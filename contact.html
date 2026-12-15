@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Centralia</title>
+<meta name="description" content="Contactez Centralia : commune, producteur, habitant, partenaire ou investisseur.">
+<meta property="og:title" content="Contact | Centralia">
+<meta property="og:description" content="Contactez Centralia : commune, producteur, habitant, partenaire ou investisseur.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#265933">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html" aria-label="Centralia, accueil">
+  <span class="logo__mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></span>
+  <span class="logo__text">Centralia<small>Le cœur des villages suisses</small></span>
+</a>
+    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="epicerie.html">L'épicerie</a>
+      <a href="services.html">Services</a>
+      <a href="communes.html">Communes</a>
+      <a href="producteurs.html">Producteurs</a>
+      <a href="a-propos.html">À propos</a>
+      <a class="btn btn--primary btn--small" href="contact.html">Nous contacter</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="page-hero"><div class="container">
+  <span class="eyebrow">Contact</span>
+  <h1>Parlons de votre village.</h1>
+  <p class="lead">Une question, une idée, un projet ? Écrivez-nous. Nous répondons en général sous 48 heures.</p>
+</div></section>
+
+<section class="section"><div class="container split" style="align-items:start">
+  <div class="panel">
+    <form class="form" id="contact-form" novalidate>
+      <div class="row">
+        <div><label for="nom">Nom complet</label><input id="nom" name="nom" autocomplete="name" required></div>
+        <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row">
+        <div><label for="sujet">Je suis / je souhaite</label>
+          <select id="sujet" name="sujet">
+            <option value="general">Question générale</option>
+            <option value="commune">Je représente une commune</option>
+            <option value="lieu">Proposer un village</option>
+            <option value="producteur">Je suis producteur·rice</option>
+            <option value="service">Proposer un service</option>
+            <option value="produit">Suggérer un produit</option>
+            <option value="investir">Investir / partenariat</option>
+          </select></div>
+        <div><label for="lieu">Commune (facultatif)</label><input id="lieu" name="lieu" placeholder="ex. Chardonne"></div>
+      </div>
+      <div><label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea></div>
+      <button class="btn btn--primary" type="submit">Envoyer <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="hint">Le bouton ouvre votre messagerie avec le message prêt à envoyer. Vos données ne sont utilisées que pour vous répondre (<a href="mentions-legales.html#confidentialite">confidentialité</a>).</p>
+    </form>
+  </div>
+  <div class="grid" style="gap:28px">
+    <div class="contact-item"><div class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></svg></div><div><h3 style="margin:0 0 4px">E-mail</h3><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></div></div>
+    <div class="contact-item"><div class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div><div><h3 style="margin:0 0 4px">Communes</h3><p style="color:var(--muted);margin:0">Nous nous déplaçons volontiers pour une première rencontre.</p></div></div>
+    <div class="contact-item"><div class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><h3 style="margin:0 0 4px">Région</h3><p style="color:var(--muted);margin:0">Tatroz (FR), Riviera–Veveyse et Suisse romande</p></div></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Centralia, accueil">
+  <span class="logo__mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></span>
+  <span class="logo__text">Centralia<small>Le cœur des villages suisses</small></span>
+</a>
+        <p>Des épiceries autonomes ouvertes 7j/7, et autour d'elles, les services dont nos villages ont besoin.</p>
+      </div>
+      <div>
+        <h4>Découvrir</h4>
+        <ul>
+          <li><a href="epicerie.html">Notre épicerie à Tatroz</a></li>
+          <li><a href="services.html">Services villageois</a></li>
+          <li><a href="a-propos.html">Notre histoire</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Partenaires</h4>
+        <ul>
+          <li><a href="communes.html">Communes</a></li>
+          <li><a href="producteurs.html">Producteurs</a></li>
+          <li><a href="contact.html?sujet=lieu">Proposer un village</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li>
+          <li><a href="contact.html">Formulaire de contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="mentions-legales.html#confidentialite">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Centralia Sàrl (en constitution) · Canton de Vaud</span>
+      <span>Fait en Suisse 🇨🇭</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
