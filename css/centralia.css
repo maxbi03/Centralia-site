@@ -1,0 +1,182 @@
+/* ===================================================================
+ * Centralia : adaptations du template Booth (styleshout.com)
+ * Chargé APRÈS css/styles.css. 1rem = 10px dans ce template.
+ * ------------------------------------------------------------------- */
+
+/* ---------- Couleurs de la marque ---------- */
+:root {
+    --color-1          : hsla(137, 40%, 30%, 1);   /* vert forêt  */
+    --color-1-lightest : hsla(137, 40%, 85%, 1);
+    --color-1-lighter  : hsla(137, 40%, 70%, 1);
+    --color-1-light    : hsla(137, 40%, 42%, 1);
+    --color-1-dark     : hsla(137, 40%, 22%, 1);
+    --color-1-darker   : hsla(137, 40%, 15%, 1);
+    --color-1-darkest  : hsla(137, 40%, 9%, 1);
+    --color-2          : hsla(4, 76%, 48%, 1);     /* rouge suisse */
+    --color-2-light    : hsla(4, 76%, 58%, 1);
+    --color-2-dark     : hsla(4, 76%, 38%, 1);
+    --c-cream          : #f6f3ec;
+}
+
+/* ---------- Logo ---------- */
+.c-logo {
+    display: flex; align-items: center; gap: 1.2rem; text-decoration: none; color: white;
+    font-family: var(--font-1); font-weight: 600; font-size: 2.2rem; letter-spacing: -.02em; line-height: 1;
+}
+.c-logo:hover, .c-logo:focus { color: white; }
+.c-logo__mark {
+    width: 3.8rem; height: 3.8rem; border-radius: 1rem; background: var(--color-1); display: grid; place-items: center;
+    position: relative; flex: none;
+}
+.c-logo__mark svg { width: 2.2rem; height: 2.2rem; stroke: white; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.c-logo__mark::after {
+    content: ""; position: absolute; top: -.3rem; right: -.3rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--color-2);
+}
+.s-header__logo { width: auto !important; }
+.s-header__logo a.c-logo { display: flex; }
+.c-block .s-about__howto { margin-top: 0; }
+.c-howto-right { align-self: center; }
+.s-header__logo .c-logo { white-space: nowrap; }
+
+/* ---------- Icônes au trait (remplacent les icônes pleines de Booth) ---------- */
+.icon { width: 2.4rem; height: 2.4rem; fill: none !important; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon path, .icon circle, .icon rect { fill: none !important; }
+.s-about__feature-icon-block { color: var(--color-1); background-color: hsla(137, 40%, 30%, .09); }
+.s-about__feature-icon-block .icon { width: var(--vspace-1); height: var(--vspace-1); }
+.btn .icon { width: 1.8rem; height: 1.8rem; margin-left: .8rem; vertical-align: -.3rem; }
+
+/* ---------- Héros ---------- */
+.s-intro__bg { background-image: url(../images/hero-village.svg); background-position: center bottom; }
+.s-intro__bg::before { opacity: .15; }
+.s-intro__bg::after  { opacity: .6; }
+.s-intro__eyebrow {
+    display: inline-flex; align-items: center; gap: 1rem; font-size: 1.4rem; font-weight: 500; letter-spacing: .02em;
+    padding: .6rem 1.6rem; border-radius: 99px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+    margin-bottom: var(--vspace-0_75); color: white;
+}
+.s-intro__eyebrow::before { content: ""; width: .8rem; height: .8rem; border-radius: 50%; background: var(--color-2); box-shadow: 0 0 0 .4rem rgba(213,43,30,.3); }
+.s-intro__content-desc a { color: white; text-decoration: underline; text-underline-offset: .3rem; }
+.s-intro__content-btn { color: var(--color-1-dark) !important; }
+.s-intro__content-btn:hover, .s-intro__content-btn:focus { background-color: var(--color-1) !important; border-color: var(--color-1) !important; color: white !important; }
+.s-intro__textlink { color: white; font-weight: 500; font-size: 1.6rem; align-self: center; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.5); }
+.s-intro__textlink:hover { color: white; border-color: white; }
+
+/* Héros des pages intérieures : plus court */
+.s-intro--page { height: auto; min-height: 0; }
+.s-intro--page .s-intro__content { padding-top: calc(var(--vspace-5) + 4rem); padding-bottom: var(--vspace-2); }
+.s-intro--page .s-intro__content-title { --text-title-size: 6.4rem; }
+.s-intro--page .s-intro__bg { background-position: center 85%; }
+
+/* ---------- Sections ---------- */
+.s-about { background-color: var(--c-cream); }
+.s-about__stats { background-color: white; }
+.s-about__stats-count { font-size: 7.2rem; }
+.s-about__stats-item h5 { margin-top: 1.2rem; }
+.c-block { margin-top: calc(5 * var(--space)); }
+.c-block:first-child { margin-top: 0; }
+.c-block .section-header::before { color: rgba(38, 89, 51, .08); }
+.section-header .desc a { color: var(--color-1); }
+.c-white { background: white; padding-top: var(--vspace-4); padding-bottom: var(--vspace-4); }
+.c-cols h4, .c-cols .h5 { margin-top: 0; }
+.c-cols p { color: var(--color-text-light); }
+.c-cols a.c-colcard { display: block; color: inherit; padding: var(--vspace-1); border-radius: var(--border-radius); border: 1px solid var(--color-border); background: white; height: 100%; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.c-cols a.c-colcard:hover { border-color: var(--color-1-lighter); transform: translateY(-3px); box-shadow: 0 20px 30px -24px rgba(0,0,0,.35); }
+.c-colcard .c-more { color: var(--color-1); font-weight: 500; font-size: 1.5rem; }
+.c-center { text-align: center; }
+.c-mt { margin-top: var(--vspace-1_5); }
+
+/* Statut des services */
+.c-status {
+    display: inline-block; font-size: 1.1rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+    padding: .3rem 1rem; border-radius: 99px; margin-left: .8rem; vertical-align: .3rem;
+}
+.c-status--live  { background: #dff2e3; color: #1d6b33; }
+.c-status--soon  { background: #fff1d6; color: #8a5a00; }
+.c-status--study { background: #ecebf7; color: #4a4589; }
+.c-legend { margin-top: var(--vspace-0_75); }
+.c-legend .c-status { margin: 0 .8rem 0 0; }
+
+/* Bloc à droite des étapes : illustration du "hub" */
+.c-hub { position: relative; aspect-ratio: 1; width: 100%; max-width: 46rem; margin: 0 auto; }
+.c-hub__ring { position: absolute; inset: 8%; border: 2px dashed rgba(38,89,51,.3); border-radius: 50%; }
+.c-hub__core {
+    position: absolute; inset: 30%; border-radius: 50%; background: var(--color-1); color: white; text-align: center;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 30px 50px -25px rgba(38,89,51,.9);
+    font-size: 1.6rem; line-height: 1.25; font-weight: 500;
+}
+.c-hub__core .icon { width: 3.6rem; height: 3.6rem; margin-bottom: .6rem; }
+.c-hub__core small { display: block; font-size: 1.2rem; opacity: .75; font-weight: 400; }
+.c-hub__node {
+    position: absolute; width: 23%; aspect-ratio: 1; border-radius: 50%; background: white; transform: translate(-50%, -50%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--color-1);
+    box-shadow: 0 20px 30px -20px rgba(0,0,0,.35); font-size: 1.2rem; font-weight: 500;
+}
+.c-hub__node span { color: var(--color-text-dark); margin-top: .4rem; }
+
+/* Carte "liste" à droite (producteurs, épicerie) */
+.c-panel { background: white; border-radius: var(--border-radius); border: 1px solid var(--color-border); padding: var(--vspace-1_5); box-shadow: 0 34px 40px -40px rgba(0,0,0,.3); }
+.c-panel h3 { margin-top: 0; }
+.c-checklist { list-style: none; margin: 0; padding: 0; }
+.c-checklist li { display: flex; gap: 1.2rem; align-items: flex-start; margin-bottom: 1.4rem; padding-left: 0; }
+.c-checklist .icon { color: var(--color-1); flex: none; margin-top: .3rem; }
+
+/* Pricing réutilisé pour "Qui fait quoi" */
+.item-plan__per { margin-top: .6rem; }
+.item-plan__features .icon { display: none; }
+.c-role-title { font-size: 3.2rem !important; line-height: 1.2; }
+
+/* Équipe */
+.c-person { display: flex; gap: 2.4rem; align-items: flex-start; background: white; border-radius: var(--border-radius); border: 1px solid var(--color-border); padding: var(--vspace-1_25); height: 100%; }
+.c-avatar { width: 8rem; height: 8rem; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--color-1); color: white; font-size: 2.6rem; font-weight: 600; }
+.c-person h3 { margin: 0; }
+.c-person .c-role { color: var(--color-1); font-weight: 500; font-size: 1.5rem; margin-bottom: 1rem; }
+.c-person p { color: var(--color-text-light); margin-bottom: 0; }
+
+/* CTA vert (section download) */
+.s-download .btn { margin: 0 .8rem 1.6rem; }
+.s-download .btn--white { background: white; border-color: white; color: var(--color-1-dark); }
+.s-download .btn--white:hover { background: var(--color-1-darker); border-color: var(--color-1-darker); color: white; }
+.s-download .btn--outline-white { background: transparent; border-color: rgba(255,255,255,.6); color: white; }
+.s-download .btn--outline-white:hover { border-color: white; background: rgba(255,255,255,.1); color: white; }
+.s-download__actions { text-align: center; margin-top: var(--vspace-1); }
+
+/* Formulaire de contact */
+.c-form label { font-weight: 500; }
+.c-form select { background-color: white; }
+.c-form .c-hint { font-size: 1.5rem; color: var(--color-text-light); }
+.c-contact-item { display: flex; gap: 1.6rem; margin-bottom: var(--vspace-1); }
+.c-contact-item h4 { margin: 0 0 .4rem; }
+.c-contact-item p { margin: 0; color: var(--color-text-light); }
+
+/* Texte légal */
+.c-prose { max-width: 80rem; }
+.c-note { background: #fff8e6; border: 1px solid #f1d9a0; border-radius: var(--border-radius); padding: 1.6rem 2rem; color: #6b4e00; font-size: 1.6rem; }
+
+/* Pied de page */
+.s-footer__top .btn { margin-top: var(--vspace-0_5); }
+.s-footer .c-logo { margin-bottom: var(--vspace-0_75); }
+.s-footer__bottom p { max-width: 42rem; }
+
+/* Mobile */
+@media screen and (max-width: 800px) {
+    .s-intro--page .s-intro__content-title { --text-title-size: 4.4rem; }
+    .c-person { flex-direction: column; }
+}
+@media screen and (max-width: 600px) {
+    .s-about__stats-count { font-size: 5.6rem; }
+    .c-hub__node { font-size: 1rem; }
+    .c-hub__node .icon { width: 1.8rem; height: 1.8rem; }
+    .c-hub__core { font-size: 1.3rem; }
+}
+
+/* Correctifs de contraste */
+.s-intro__content-buttons { flex-wrap: wrap; align-items: center; gap: 1.6rem 0; }
+.btn.s-intro__content-btn { background-color: white !important; border-color: white !important; color: var(--color-1-dark) !important; }
+.btn.s-intro__content-btn:hover, .btn.s-intro__content-btn:focus { background-color: var(--color-1) !important; border-color: var(--color-1) !important; color: white !important; }
+.s-intro__textlink { white-space: nowrap; }
+.s-footer a { color: var(--color-1-lighter); }
+.s-footer a:hover, .s-footer a:focus { color: white; }
+.s-footer .c-logo, .s-footer .c-logo:hover { color: white; }
+.s-footer__top h2 { color: var(--color-1-lighter) !important; }
+.s-intro--page .s-intro__bg::before { opacity: .45; }
+.c-form select { background-color: rgba(0,0,0,.07); border: 0; border-radius: var(--border-radius); height: var(--vspace-2); padding: 0 4rem 0 2rem; color: var(--color-text-dark); }
