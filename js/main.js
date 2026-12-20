@@ -1,114 +1,155 @@
 /* =====================================================================
-   CENTRALIA — interactions (JavaScript vanilla)
+   CENTRALIA — interactions (JavaScript vanilla, sans dépendance)
    ===================================================================== */
 (function () {
   "use strict";
   var D = window.CENTRALIA || {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var km = function (k) { return k.toFixed(1) + " km"; };
-  var h = function (t) { return t.slice(0, 2) + "h"; };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var ICON = function (p) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'; };
+  var I_CHECK = ICON('<path d="M5 12.5l4.5 4.5L19 7.5"/>');
+  var I_PIN = ICON('<path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>');
+  var I_PLUS = ICON('<path d="M12 5v14M5 12h14"/>');
+  var CH = '<svg class="ch" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#D52B1E"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg>';
+  var stores = (D.stores || []);
+  var real = stores.filter(function (s) { return !s.example; });
 
-  /* ---------- Heure de Tatroz + statut ---------- */
-  function now() {
-    var parts = new Intl.DateTimeFormat("fr-CH", { timeZone: D.timezone || "Europe/Zurich", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
-    var o = {}; parts.forEach(function (p) { o[p.type] = p.value; });
-    return { min: (+o.hour % 24) * 60 + +o.minute, txt: o.hour + ":" + o.minute };
+  /* ---------- Statut d'un magasin ---------- */
+  function zurichMinutes() {
+    var p = new Intl.DateTimeFormat("fr-CH", { timeZone: D.timezone || "Europe/Zurich", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    return (+o.hour % 24) * 60 + +o.minute;
   }
-  function toMin(t) { var a = t.split(":"); return +a[0] * 60 + +a[1]; }
-  function status() {
-    var n = now(), range = h(D.open) + " – " + h(D.close);
-    var s;
-    if (!D.live) s = { cls: "pill--ambre", txt: "Ouverture " + D.openingLabel + " · " + h(D.open) + "–" + h(D.close), short: "Ouverture " + D.openingLabel, row: "soon" };
-    else if (n.min >= toMin(D.open) && n.min < toMin(D.close)) s = { cls: "", txt: "Ouvert 7j/7 (" + range + ")", short: "Ouvert · accès libre", row: "ok" };
-    else s = { cls: "pill--ambre", txt: "Fermé · ouvre à " + h(D.open), short: "Fermé · ouvre à " + h(D.open), row: "soon" };
-    $$("[data-pill]").forEach(function (el) {
-      el.className = "pill " + s.cls;
-      el.innerHTML = '<span class="pill__dot" aria-hidden="true"></span>' + esc(s.txt);
+  var toMin = function (t) { var a = t.split(":"); return +a[0] * 60 + +a[1]; };
+  var hhmm = function (t) { return t.replace(":", "h"); };
+  function statusOf(s) {
+    if (s.example) return { cls: "status--example", label: "Format d'exemple · recherche de commune" };
+    var range = hhmm(s.open) + " – " + hhmm(s.close);
+    if (!s.live) return { cls: "status--soon", label: "Ouverture " + s.opening + " · 7j/7", range: range };
+    var m = zurichMinutes(), open = m >= toMin(s.open) && m < toMin(s.close);
+    return open ? { cls: "status--open", label: "Ouvert 7j/7", range: range } : { cls: "status--closed", label: "Fermé · ouvre à " + hhmm(s.open), range: range };
+  }
+  function statusHTML(s) {
+    var st = statusOf(s);
+    return '<span class="status-wrap"><span class="status ' + st.cls + '"><span class="status__dot" aria-hidden="true"></span>' + esc(st.label) + '</span>' +
+      (st.range ? '<span class="status__range">' + esc(st.range) + '</span>' : "") + '</span>';
+  }
+
+  /* ---------- Magasin choisi ---------- */
+  var current = real[0];
+  try { var saved = localStorage.getItem("centralia-store"); real.forEach(function (s) { if (s.id === saved) current = s; }); } catch (e) {}
+  function setStore(id) {
+    real.forEach(function (s) { if (s.id === id) current = s; });
+    try { localStorage.setItem("centralia-store", current.id); } catch (e) {}
+    paintStore();
+  }
+  function paintStore() {
+    if (!current) return;
+    $$("[data-store-status]").forEach(function (el) { el.innerHTML = statusHTML(current); });
+    $$("[data-store-name]").forEach(function (el) { el.textContent = current.name; });
+    $$("[data-store-address]").forEach(function (el) { el.textContent = current.address; });
+    $$("[data-store-hours]").forEach(function (el) { el.textContent = current.open + " – " + current.close; });
+    $$("[data-store-network]").forEach(function (el) { el.textContent = current.network || "—"; });
+    $$("[data-store-opening]").forEach(function (el) { el.textContent = current.live ? "Ouvert" : "Ouverture " + current.opening; });
+    $$("select[data-store-select]").forEach(function (sel) { sel.value = current.id; });
+  }
+  function picker() {
+    $$("select[data-store-select]").forEach(function (sel) {
+      sel.innerHTML = real.map(function (s) { return '<option value="' + esc(s.id) + '">' + esc(s.village) + " (" + esc(s.canton) + ")</option>"; }).join("") +
+        '<option value="" disabled>Autres villages : bientôt</option>';
+      sel.addEventListener("change", function () { if (sel.value) setStore(sel.value); });
     });
-    $$("[data-status-short]").forEach(function (el) { el.textContent = s.short; el.className = s.row; });
-    $$("[data-clock]").forEach(function (el) { el.textContent = n.txt; });
+    paintStore();
+    setInterval(paintStore, 30000);
   }
 
-  function facts() {
-    var W = D.widgets || {};
-    $$("[data-hours]").forEach(function (el) { el.textContent = D.open + " – " + D.close; });
-    $$("[data-bread]").forEach(function (el) { el.textContent = W.bread || ""; });
-    $$("[data-lockers]").forEach(function (el) { el.textContent = W.lockers || ""; });
-    $$("[data-payment]").forEach(function (el) { el.textContent = W.payment || ""; });
-    $$("[data-coords]").forEach(function (el) { el.textContent = D.lat.toFixed(2) + "° N · " + D.lon.toFixed(2) + "° E"; });
-    $$("[data-alt]").forEach(function (el) { el.textContent = D.altitude; });
+  /* ---------- Recherche par NPA ou village ---------- */
+  function finder() {
+    var form = $("#finder"); if (!form) return;
+    var out = $("#finder-result");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var q = form.q.value.trim().toLowerCase();
+      if (!q) { form.q.focus(); return; }
+      var hit = real.filter(function (s) {
+        return (s.npa || []).indexOf(q) >= 0 || (s.keywords || []).some(function (k) { return k.indexOf(q) === 0 || q.indexOf(k) >= 0; });
+      })[0];
+      out.hidden = false;
+      if (hit) {
+        setStore(hit.id);
+        out.innerHTML = '<strong>' + esc(hit.name) + '</strong><br>' + esc(hit.address) + '<br>' + statusHTML(hit) +
+          '<br><a class="btn btn--primary" href="index.html#magasins">Voir ce magasin</a>';
+      } else {
+        out.innerHTML = "<strong>Pas encore de magasin près de « " + esc(form.q.value.trim()) + " ».</strong><br>Notre premier magasin ouvre à Tatroz (FR). Vous aimeriez une épicerie dans votre village ?" +
+          '<br><a class="btn btn--ambre" href="contact.html?sujet=lieu">Proposer mon village</a>';
+      }
+    });
+  }
+
+  /* ---------- Réseau de magasins ---------- */
+  function network() {
+    var box = $("#stores"); if (!box) return;
+    box.innerHTML = stores.map(function (s) {
+      var li = (s.services || []).map(function (x) { return "<li>" + I_CHECK + "<span>" + esc(x) + "</span></li>"; }).join("");
+      if (s.example) {
+        return '<article class="store store--example"><div class="store__head"><div class="store__pin">' + I_PLUS + '</div><span class="badge badge--gris">Exemple de format</span></div>' +
+          "<h3>" + esc(s.name) + '</h3><p class="store__addr">' + esc(s.village) + " · " + esc(s.canton) + "</p>" + statusHTML(s) +
+          '<p class="store__addr">' + esc(s.note) + "</p><ul>" + li + '</ul><a class="btn btn--outline" href="communes.html">Accueillir ce magasin</a></article>';
+      }
+      return '<article class="store store--main"><div class="store__head"><div class="store__pin">' + I_PIN + '</div><span class="badge badge--vert">Premier magasin</span></div>' +
+        "<h3>" + esc(s.name) + '</h3><p class="store__addr">' + esc(s.address) + "<br><small>" + esc(s.addressNote || "") + "</small></p>" + statusHTML(s) +
+        "<ul>" + li + '</ul><a class="btn btn--primary" href="#acces" data-pick="' + esc(s.id) + '">Voir ce magasin</a></article>';
+    }).join("");
+    $$("[data-pick]", box).forEach(function (a) { a.addEventListener("click", function () { setStore(a.getAttribute("data-pick")); }); });
+  }
+
+  /* ---------- Offres à onglets ---------- */
+  function offers() {
+    var tabs = $("#tabs"), grid = $("#offers"); if (!tabs || !grid) return;
+    var list = D.offers || [], names = D.offerTabs || [];
+    tabs.innerHTML = names.map(function (n, i) { return '<button type="button" role="tab" aria-selected="' + (i === 0) + '" aria-controls="offers" data-tab="' + esc(n) + '">' + esc(n) + "</button>"; }).join("");
+    function show(name) {
+      $$("button", tabs).forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-tab") === name ? "true" : "false"); });
+      grid.innerHTML = list.filter(function (o) { return o.tab === name; }).slice(0, 4).map(function (o) {
+        return '<article class="offer"><div class="photo"><img src="' + esc(o.img) + '" alt="" loading="lazy" width="400" height="300">' +
+          (o.badge ? '<span class="badge badge--ambre">' + esc(o.badge) + "</span>" : "") + "</div>" +
+          '<div class="offer__body"><div class="offer__origin">' + CH + "Canton de " + esc(o.origin) + "</div>" +
+          "<h3>" + esc(o.name) + '</h3><div class="offer__producer">' + esc(o.producer) + "</div>" +
+          '<div class="offer__foot"><span class="offer__unit">' + esc(o.unit) + '</span><span class="offer__price">CHF ' + o.price.toFixed(2) + "</span></div></div></article>";
+      }).join("");
+    }
+    tabs.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) show(b.getAttribute("data-tab")); });
+    show(names[0]);
+  }
+
+  /* ---------- Téléphone d'assistance ---------- */
+  function phone() {
+    $$("[data-phone]").forEach(function (el) {
+      if (D.phone) { el.textContent = D.phone; if (el.tagName === "A") el.href = "tel:" + D.phone.replace(/\s/g, ""); }
+      else { el.textContent = el.getAttribute("data-phone-empty") || "Numéro communiqué à l'ouverture"; el.classList.add("is-empty"); if (el.tagName === "A") el.removeAttribute("href"); }
+    });
   }
 
   /* ---------- Menu mobile ---------- */
   function menu() {
-    var b = $(".menu-btn"), nav = $("#nav-links");
-    if (!b || !nav) return;
-    b.addEventListener("click", function () { b.setAttribute("aria-expanded", nav.classList.toggle("is-open")); });
-    $$("a", nav).forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("is-open"); }); });
+    var b = $(".menu-btn"), m = $("#menu"); if (!b || !m) return;
+    b.addEventListener("click", function () { var o = m.classList.toggle("is-open"); b.setAttribute("aria-expanded", o); });
   }
 
-  /* ---------- Produits & producteurs ---------- */
-  var STOCK = { ok: ["En stock", ""], low: ["Bientôt épuisé", "stock--low"], out: ["Épuisé", "stock--out"] };
-  function products() {
-    var grid = $("#products"), bar = $("#filters"), more = $("#more"), count = $("#count");
-    if (!grid || !D.products) return;
-    // ordre « vitrine » : une catégorie après l'autre, pour une sélection variée
-    var cats = [], byCat = {};
-    D.products.forEach(function (p) { if (!byCat[p.cat]) { byCat[p.cat] = []; cats.push(p.cat); } byCat[p.cat].push(p); });
-    var list = [], i = 0, left = D.products.length;
-    while (left) { cats.forEach(function (c) { if (byCat[c][i]) { list.push(byCat[c][i]); left--; } }); i++; }
-    var img = D.categoryImages || {};
-    grid.innerHTML = list.map(function (p) {
-      var st = STOCK[p.stock] || STOCK.ok;
-      return '<article class="product" data-cat="' + esc(p.cat) + '">' +
-        '<div class="photo"><img src="' + esc(p.photo || img[p.cat] || "") + '" alt="' + esc(p.name) + '" loading="lazy" width="400" height="300"></div>' +
-        '<div class="product__meta"><div><h3>' + esc(p.name) + '</h3><div class="product__farm">' + esc(p.farm) + '</div></div>' +
-        '<span class="product__km">' + km(p.km) + '</span></div>' +
-        '<span class="stock ' + st[1] + '">' + st[0] + '</span></article>';
-    }).join("");
-    var cards = $$(".product", grid), filter = "", expanded = false, N = D.productsShown || 6;
-    function render() {
-      var shown = 0, total = 0;
-      cards.forEach(function (c) {
-        var match = !filter || c.getAttribute("data-cat") === filter;
-        if (match) total++;
-        var vis = match && (filter || expanded || shown < N);
-        if (vis) shown++;
-        c.hidden = !vis;
-      });
-      if (more) { more.hidden = !!filter || expanded || total <= N; }
-      if (count) count.textContent = shown + " / " + D.products.length + " produits affichés";
-    }
-    bar.innerHTML = ['<button type="button" aria-pressed="true" data-f="">Tout</button>']
-      .concat(cats.map(function (c) { return '<button type="button" aria-pressed="false" data-f="' + esc(c) + '">' + esc(c) + '</button>'; })).join("");
-    bar.addEventListener("click", function (e) {
-      var b = e.target.closest("button"); if (!b) return;
-      filter = b.getAttribute("data-f");
-      $$("button", bar).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-      render();
-    });
-    if (more) more.addEventListener("click", function () { expanded = true; render(); });
-    render();
-  }
-
-  /* ---------- Formulaire de contact ---------- */
+  /* ---------- Contact ---------- */
   function contact() {
     var form = $("#contact-form"); if (!form) return;
-    var to = form.getAttribute("data-to");
     var s = new URLSearchParams(location.search).get("sujet");
     if (s && form.sujet.querySelector('option[value="' + s + '"]')) form.sujet.value = s;
     form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
+      e.preventDefault(); if (!form.reportValidity()) return;
       var label = form.sujet.options[form.sujet.selectedIndex].text;
       var subject = "[Site] " + label + (form.lieu.value ? " – " + form.lieu.value : "");
-      var body = form.message.value + "\n\n—\n" + form.nom.value + "\n" + form.email.value;
-      location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      var body = form.message.value + "\n\n—\n" + form.nom.value + "\n" + form.email.value + (form.tel && form.tel.value ? "\n" + form.tel.value : "");
+      location.href = "mailto:" + (D.email || "") + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
   }
 
-  facts(); status(); setInterval(status, 15000);
-  menu(); products(); contact();
+  picker(); finder(); network(); offers(); phone(); menu(); contact();
 })();

@@ -3,117 +3,144 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Centralia · L'épicerie de Tatroz, ouverte 7j/7</title>
-<meta name="description" content="L'épicerie autonome de Tatroz, ouverte 7j/7 de 6h à 23h, avec les produits des fermes voisines. Un projet Centralia, dans le réseau La Petite Épicerie.">
-<meta property="og:title" content="Centralia · L'épicerie de Tatroz, ouverte 7j/7">
-<meta property="og:description" content="L'épicerie autonome de Tatroz, ouverte 7j/7 de 6h à 23h, avec les produits des fermes voisines. Un projet Centralia, dans le réseau La Petite Épicerie.">
+<title>Centralia · Épiceries de village ouvertes 7j/7</title>
+<meta name="description" content="Centralia : des épiceries de village autonomes, ouvertes 7j/7 de 6h à 23h, avec des produits frais et suisses. Premier magasin à Tatroz (FR).">
+<meta property="og:title" content="Centralia · Épiceries de village ouvertes 7j/7">
+<meta property="og:description" content="Centralia : des épiceries de village autonomes, ouvertes 7j/7 de 6h à 23h, avec des produits frais et suisses. Premier magasin à Tatroz (FR).">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1E3A2F">
+<meta name="theme-color" content="#1B4332">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/data.js" defer></script>
 <script src="js/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="nav">
-  <div class="container nav__inner">
-    <a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
-    <nav class="nav__links" id="nav-links" aria-label="Navigation principale"><a href="index.html#concept">Le concept</a><a href="index.html#produits">Produits</a><a href="index.html#village">Infos pratiques</a><a href="services.html">Services</a><a href="communes.html">Communes</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a></nav>
-    <div class="nav__right">
-      <span class="pill pill--ambre" data-pill><span class="pill__dot"></span>Ouverture 2027 · 06h–23h</span>
-      <a class="btn btn--primary" href="index.html#concept">Comment entrer ?</a>
-      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    </div>
-  </div>
-</header>
+<div class="topbar"><div class="container topbar__inner">
+  <div class="store-picker"><label for="store-select">Votre magasin :</label><select id="store-select" data-store-select><option>Tatroz (FR)</option></select><span data-store-status><span class="status status--soon"><span class="status__dot"></span>Ouverture 2027 · 7j/7</span></span></div>
+  <a class="topbar__help" href="aide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Assistance &amp; aide seniors</a>
+</div></div>
+<header class="header"><div class="container header__inner">
+  <a class="logo" href="index.html" aria-label="Centralia, accueil"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#1B4332"/><path d="M8 30l9-15 5.5 9 3.5-5.5L34 30z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="31" cy="11" r="3.6" fill="#E09F3E"/></svg><span class="logo__txt"><span class="logo__name">Centralia</span><span class="logo__tag">Épiceries de village · 7j/7</span></span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+  <nav class="menu" id="menu" aria-label="Menu principal"><a href="index.html#magasins">Nos magasins</a><a href="index.html#produits">Nos produits</a><a href="index.html#comment">Comment ça marche ?</a><a href="producteurs.html">Producteurs suisses</a><a href="communes.html">Ouvrir un point de vente</a><a class="btn btn--ambre" href="index.html#trouver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Trouver mon magasin</a></nav>
+</div></header>
 <main id="contenu">
-<section class="hero"><div class="container hero__grid">
-  <div>
-    <span class="kicker">Tatroz · Veveyse (FR)</span>
-    <h1 style="margin-top:18px">L'épicerie du village, <em>ouverte tous les jours.</em></h1>
-    <p class="lead">Des produits des fermes voisines, une porte qui s'ouvre avec votre téléphone, et des gérants du coin. Simple, rassurant, à deux pas de chez vous.</p>
-    <div class="btn-row">
-      <a class="btn btn--primary" href="#village">Infos pratiques <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn btn--ghost" href="#produits">Voir les produits</a>
+<section class="hero" id="trouver"><div class="container">
+  <div class="hero__grid">
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-8l4-3 4 3v8M13 21V9l4-3 4 3v12M8 21v-3h2v3"/></svg>Le commerce revient au village</span>
+      <h1>Votre épicerie de village, ouverte 7 jours sur 7.</h1>
+      <p class="lead">Des produits frais de la région, à deux pas de chez vous, de 6h à 23h. Simple pour toute la famille, rassurant pour nos aînés.</p>
+      <form class="finder" id="finder" role="search">
+        <label for="q">Trouver mon magasin</label>
+        <div class="finder__row"><input id="q" name="q" inputmode="search" autocomplete="postal-code" placeholder="NPA ou village, ex. 1617 ou Tatroz"><button class="btn btn--primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Rechercher</button></div>
+        <p class="finder__hint">Premier magasin : Tatroz (FR). D'autres villages suivront.</p>
+        <div class="finder__result" id="finder-result" hidden aria-live="polite"></div>
+      </form>
     </div>
-    <div class="facts">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><b data-hours style="font-weight:400">06:00 – 23:00</b></span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>7 jours sur 7</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg>TWINT · Carte</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l6.5-11 4 6.5 2.5-4L21 19z"/><path d="M8 10.5l1.5 1.5 1.5-1.5"/></svg>alt. <b data-alt style="font-weight:400">≈ 780 m</b></span>
+    <div class="hero__media">
+      <div class="photo photo--hero"><img src="images/hero-interieur.svg" alt="Illustration : intérieur d'épicerie en bois avec étagères de produits frais et grande fenêtre sur les Préalpes" width="1200" height="960"><span class="photo__tag">Emplacement photo · intérieur du magasin</span></div>
+      <div class="store-card" aria-live="polite">
+        <div class="store-card__name" data-store-name>Épicerie de Tatroz</div>
+        <div data-store-status></div>
+        <div class="store-card__row" style="margin-top:8px"><span>Accès libre</span><b data-store-hours>06:00 – 23:00</b></div>
+        <div class="store-card__row"><span>Paiement</span><b>TWINT · Carte</b></div>
+      </div>
     </div>
   </div>
-  <div class="hero__media">
-    <div class="photo photo--hero"><img src="images/hero-village.svg" alt="Illustration : l'épicerie en bois au pied des Préalpes, avec un panneau de randonnée jaune" width="1200" height="900"><span class="photo__tag">Emplacement photo · vitrine du village</span></div>
-    <aside class="widget widget--float" aria-label="État de l'épicerie">
-      <div class="widget__head"><span class="widget__title">Épicerie de Tatroz</span><span class="widget__clock" data-clock>--:--</span></div>
-      <div class="widget__row"><span>Statut</span><b data-status-short class="soon">Ouverture 2027</b></div>
-      <div class="widget__row"><span>Accès libre</span><b data-hours>06:00 – 23:00</b></div>
-      <div class="widget__row"><span>Pain frais du jour</span><b class="ok" data-bread>Livré à 06:30</b></div>
-      <div class="widget__row"><span>Casiers connectés</span><b class="soon" data-lockers>En préparation</b></div>
-      <div class="widget__note">APERÇU · DONNÉES EN DIRECT À L'OUVERTURE</div>
-    </aside>
+  <div class="reassure">
+    <div class="reassure__item"><div class="reassure__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><div><strong>Ouvert 365 jours par an</strong><span>7j/7, de 6h à 23h, jours fériés compris</span></div></div>
+    <div class="reassure__item"><div class="reassure__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 7h4v3h3v4h-3v3h-4v-3H7v-4h3z"/></svg></div><div><strong>Produits frais &amp; suisses</strong><span>Les fermes de la région en priorité</span></div></div>
+    <div class="reassure__item"><div class="reassure__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4a1 1 0 011-1h12a1 1 0 011 1v17M3 21h18"/><circle cx="15" cy="12" r="1"/></svg></div><div><strong>Accès simple pour tous</strong><span>Application, carte bancaire ou badge</span></div></div>
   </div>
 </div></section>
 
-<section class="section" id="concept" style="background:#FFFFFF"><div class="container">
-  <div class="section-head"><div><span class="kicker">Le concept 7j/7</span><h2>La technologie au service du village.</h2></div><p class="lead">Pas de caisse ni de file d'attente : l'épicerie fonctionne en libre-service, du matin tôt au soir tard. Et si besoin, les gérants ne sont jamais loin.</p></div>
-  <div class="steps">
-    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><path d="M8 12h8"/></svg></div><span class="step__num">01</span></div><h3>Je scanne ou je badge</h3><p>À l'entrée, l'application du réseau ou votre carte déverrouille la porte. Inscription une seule fois.</p></div>
-    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/><path d="M9 14v3M15 14v3"/></svg></div><span class="step__num">02</span></div><h3>Je fais mes courses</h3><p>Produits frais, épicerie, boissons, hygiène. Prenez votre temps, personne ne vous presse.</p></div>
-    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></div><span class="step__num">03</span></div><h3>Je paie sans attendre</h3><p>TWINT ou carte, au terminal ou dans l'application. Le ticket arrive sur votre téléphone.</p></div>
+<section class="section section--lin" id="comment"><div class="container">
+  <div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Comment ça marche ?</span><h2>Faire ses courses, en trois étapes.</h2><p class=lead>Pas de caisse ni de file d'attente. Et si vous avez une question, quelqu'un vous répond.</p></div><a class="btn btn--outline" href="aide.html">Guide pas à pas</a></div>
+  <div class="how">
+    <div class="how__step"><span class="how__num">1</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><path d="M7 12h10"/></svg></span><h3>J'entre</h3><p>Je présente ma carte bancaire, mon badge ou mon téléphone devant le lecteur à côté de la porte. La porte s'ouvre.</p></div>
+    <div class="how__step"><span class="how__num">2</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/><path d="M9 14v3M15 14v3"/></svg></span><h3>Je fais mes courses</h3><p>Je prends mon temps. Les produits sont rangés clairement et les prix sont bien affichés.</p></div>
+    <div class="how__step"><span class="how__num">3</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></span><h3>Je paie à la borne</h3><p>Je passe mes articles à la borne et je paie par carte ou TWINT. Un ticket m'est remis si je le souhaite.</p></div>
   </div>
-  <div class="concept-foot"><span class="pill" style="background:rgba(46,139,87,.1)"><span class="pill__dot"></span>Accès libre 7j/7</span><span>Accès personnel et sécurisé, en partenariat avec <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</span></div>
+  <div class="nophone">
+    <div class="nophone__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M3 3l18 18"/></svg></div>
+    <div><h3>Pas de smartphone ? Aucun souci.</h3>
+      <p>Vous pouvez faire vos courses sans téléphone, avec ce que vous avez déjà dans votre porte-monnaie :</p>
+      <ul><li>votre <strong>carte bancaire habituelle</strong>, pour entrer et pour payer ;</li><li>ou un <strong>badge personnel</strong>, remis à l'inscription (prévu).</li></ul></div>
+    <a class="btn btn--primary" href="aide.html#sans-smartphone">En savoir plus</a>
+  </div>
 </div></section>
 
 <section class="section" id="produits"><div class="container">
-  <div class="section-head"><div><span class="kicker">Produits &amp; producteurs locaux</span><h2>Ce qui pousse autour, sur nos étagères.</h2></div><p class="lead">Chaque produit affiche sa ferme et la distance jusqu'à l'épicerie. Plus c'est près, mieux c'est.</p></div>
-  <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie"></div>
-  <div class="products" id="products"></div>
-  <noscript><p>Activez JavaScript pour afficher les produits.</p></noscript>
-  <div class="products-foot"><span class="mono" id="count"></span><span class="btn-row"><button class="btn btn--ghost" id="more" type="button">Voir toute la sélection</button><a class="btn btn--ghost" href="producteurs.html">Devenir producteur</a></span></div>
-  <p class="hint" style="margin-top:14px">Sélection d'exemple : producteurs en cours de sélection, disponibilités reliées au stock à l'ouverture.</p>
+  <div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/><path d="M9 14v3M15 14v3"/></svg>L'assortiment &amp; les offres de la semaine</span><h2>Le frais de la région, pour toute la famille.</h2><p class=lead>Pain livré le matin, produits laitiers de la vallée, paniers pensés pour les familles.</p></div><a class="btn btn--outline" href="producteurs.html">Nos producteurs</a></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Catégories d'offres"></div>
+  <div class="offers" id="offers" role="tabpanel"></div>
+  <p class="small-note">Offres et prix indicatifs d'exemple, avant l'ouverture du premier magasin.</p>
 </div></section>
 
-<section class="section band" id="village"><div class="container band__grid">
+<section class="section section--lin" id="magasins"><div class="container">
+  <div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Notre réseau de magasins</span><h2>Une épicerie au cœur de chaque village.</h2><p class=lead>Nous commençons à Tatroz, puis nous ouvrirons d'autres magasins avec les communes qui le souhaitent. Voici les formats que nous proposons.</p></div><a class="btn btn--ambre" href="communes.html">Ouvrir un point de vente</a></div>
+  <div class="stores" id="stores"></div>
+</div></section>
+
+<section class="section" id="acces"><div class="container">
+  <div class="cards cards--2">
+    <div class="card card--foret">
+      <span class="eyebrow" style="color:#E8D2BC"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Votre magasin</span>
+      <h2 style="color:#fff" data-store-name>Épicerie de Tatroz</h2>
+      <div data-store-status></div>
+      <ul class="check" style="margin-top:10px">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><span data-store-address>Tatroz, 1617 Attalens</span> · adresse exacte à l'ouverture</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Tous les jours, <span class="mono" data-store-hours>06:00 – 23:00</span></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4a1 1 0 011-1h12a1 1 0 011 1v17M3 21h18"/><circle cx="15" cy="12" r="1"/></svg><span>Entrée avec carte bancaire, badge ou application</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg><span>Réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener" style="color:#fff">La Petite Épicerie</a></span></li>
+      </ul>
+    </div>
+    <div class="card card--bois">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Une question avant de venir ?</span>
+      <h2>Nous sommes là pour vous aider.</h2>
+      <p>Première visite, inscription, paiement : notre page d'aide explique tout, étape par étape, en grands caractères.</p>
+      <div class="btn-row" style="margin-top:12px"><a class="btn btn--primary" href="aide.html">Assistance &amp; aide seniors</a><a class="btn btn--outline" href="contact.html">Nous écrire</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section section--bois"><div class="container commit">
+  <div class="photo"><img src="images/hero-village.svg" alt="Illustration : petite épicerie en bois dans un paysage de Préalpes" width="1200" height="900" loading="lazy"><span class="photo__tag">Emplacement photo · paysage &amp; producteurs</span></div>
   <div>
-    <span class="kicker">Au cœur du village</span>
-    <h2 style="margin-top:16px">Un commerce de proximité, comme avant. En plus simple.</h2>
-    <p class="lead" style="margin-top:20px">Quand le dernier magasin ferme, c'est un peu du village qui s'en va. Nous voulons ramener l'essentiel à distance de marche, avec les producteurs d'ici, puis ajouter pas à pas les services qui manquent.</p>
-    <ul class="values">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4-3-6.5-7-6.5 0 4 3 6.5 7 6.5zM12 10c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/></svg><div><strong>Local d'abord</strong><span>Les fermes et artisans de la région ont la meilleure place sur l'étal.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.8 0 4.5 2 4.5 5"/></svg><div><strong>Des gérants du coin</strong><span>Joignables, présents en magasin, à l'écoute de vos demandes.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg><div><strong>Des services qui s'ajoutent</strong><span>Casiers, livraison, recharge : choisis avec les habitants. <a href="services.html" style="color:#F7F5F0">Voir les services</a></span></div></li>
-    </ul>
-  </div>
-  <div class="access">
-    <div class="photo"><img src="images/plan-village.svg" alt="Plan simplifié : l'épicerie au centre du village" width="600" height="400" loading="lazy"></div>
-    <dl class="access__body">
-      <div class="access__row"><dt>ADRESSE</dt><dd>Tatroz, 1617 Attalens (FR)<small>Adresse exacte communiquée à l'ouverture.</small></dd></div>
-      <div class="access__row"><dt>HORAIRES</dt><dd>7j/7 · <span data-hours>06:00 – 23:00</span><small>Jours fériés compris.</small></dd></div>
-      <div class="access__row"><dt>ACCÈS</dt><dd>Application du réseau ou carte<small>Votre accès est personnel : aucun code à recopier.</small></dd></div>
-      <div class="access__row"><dt>CASIERS</dt><dd><span class="pill pill--ambre"><span class="pill__dot"></span>En préparation</span><small>Retrait de commandes et de colis, quand vous voulez.</small></dd></div>
-      <div class="access__row"><dt>CONTACT</dt><dd><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></dd></div>
-    </dl>
+    <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4-3-6.5-7-6.5 0 4 3 6.5 7 6.5zM12 10c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/></svg>Nos engagements</span>
+    <h2>Faire vivre les villages et ceux qui les nourrissent.</h2>
+    <div class="commit-list">
+      <div class="commit-item"><div class="commit-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-8l4-3 4 3v8M13 21V9l4-3 4 3v12M8 21v-3h2v3"/></svg></div><div><h3>Un commerce dans chaque village</h3><p>Quand le dernier magasin ferme, le village perd un lieu de vie. Nous en recréons un, ouvert tous les jours.</p></div></div>
+      <div class="commit-item"><div class="commit-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4-3-6.5-7-6.5 0 4 3 6.5 7 6.5zM12 10c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/></svg></div><div><h3>Des circuits courts suisses</h3><p>Nous achetons d'abord aux agriculteurs et artisans de la région, à un prix juste.</p></div></div>
+      <div class="commit-item"><div class="commit-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20c0-9 6-15 15-15 0 9-6 15-15 15z"/><path d="M5 20l8-8"/></svg></div><div><h3>Moins de kilomètres</h3><p>Moins de trajets en voiture pour les habitants, moins de transport pour les produits.</p></div></div>
+    </div>
+    <div class="btn-row"><a class="btn btn--primary" href="producteurs.html">Devenir producteur partenaire</a><a class="btn btn--outline" href="a-propos.html">Qui sommes-nous ?</a></div>
   </div>
 </div></section>
 
-<section class="section" ><div class="container"><div class="cta"><div><h2>Et si votre village était le prochain ?</h2><p class="lead" style="margin:12px 0 0">Élu·e, habitant·e ou producteur·rice : parlons de ce qu'une épicerie comme celle-ci pourrait apporter chez vous.</p></div><div class="btn-row"><a class="btn btn--primary" href="communes.html">Offre communes</a><a class="btn btn--ghost" href="contact.html?sujet=lieu">Proposer un village</a></div></div></div></section>
+<section class="section"><div class="container">
+  <div class="franchise">
+    <div><h2>Votre commune n'a plus de magasin ?</h2><p>Nous installons et exploitons l'épicerie, la commune nous aide à trouver le local. Un seul interlocuteur, un projet sur mesure.</p></div>
+    <div class="btn-row"><a class="btn btn--ambre" href="communes.html">Accueillir un magasin</a><a class="btn btn--white" href="contact.html?sujet=commune">Prendre contact</a></div>
+  </div>
+</div></section>
 
 </main>
-<footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
-        <p>L'épicerie autonome du village, ouverte 7j/7, et autour d'elle les services dont les habitants ont besoin. Premier point de vente à Tatroz, dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p></div>
-      <div><h4>L'épicerie</h4><ul><li><a href="index.html#concept">Le concept 7j/7</a></li><li><a href="index.html#produits">Produits</a></li><li><a href="index.html#village">Infos pratiques</a></li></ul></div>
-      <div><h4>Centralia</h4><ul><li><a href="services.html">Services</a></li><li><a href="communes.html">Communes</a></li><li><a href="producteurs.html">Producteurs</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li><li><a href="contact.html">Formulaire</a></li><li>Tatroz · 1617 Attalens (FR)</li></ul></div>
-    </div>
-    <div class="footer__bottom"><span>© 2026 Centralia Sàrl (en constitution)</span><span><span data-coords>46.52° N · 6.86° E</span> · alt. <span data-alt>≈ 780 m</span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span></div>
+<section class="helpline" aria-label="Assistance téléphonique"><div class="container helpline__inner">
+  <div class="helpline__txt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></svg><div><strong>Besoin d'aide ? Appelez-nous.</strong>Une vraie personne vous répond, sans menu compliqué.</div></div>
+  <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><a class="helpline__num" data-phone data-phone-empty="Numéro d'assistance : bientôt">Numéro d'assistance : bientôt</a><a class="btn btn--primary" href="aide.html">Lire l'aide</a></div>
+</div></section>
+<footer class="footer"><div class="container">
+  <div class="footer__grid">
+    <div><a class="logo" href="index.html" aria-label="Centralia, accueil"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#1B4332"/><path d="M8 30l9-15 5.5 9 3.5-5.5L34 30z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="31" cy="11" r="3.6" fill="#E09F3E"/></svg><span class="logo__txt"><span class="logo__name">Centralia</span><span class="logo__tag">Épiceries de village · 7j/7</span></span></a><p>Des épiceries autonomes ouvertes 7j/7 au cœur des villages suisses, avec les produits des fermes voisines. Premier magasin à Tatroz (FR), dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p></div>
+    <div><h4>Faire ses courses</h4><ul><li><a href="index.html#magasins">Nos magasins</a></li><li><a href="index.html#produits">Nos produits</a></li><li><a href="index.html#comment">Comment ça marche ?</a></li><li><a href="services.html">Services du village</a></li></ul></div>
+    <div><h4>Aide</h4><ul><li><a href="aide.html">Assistance &amp; aide seniors</a></li><li><a href="aide.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Nous écrire</a></li><li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li></ul></div>
+    <div><h4>Entreprise</h4><ul><li><a href="communes.html">Communes : accueillir un magasin</a></li><li><a href="producteurs.html">Producteurs : vendre chez nous</a></li><li><a href="contact.html?sujet=emploi">Travailler avec nous</a></li><li><a href="a-propos.html">Qui sommes-nous ?</a></li></ul></div>
   </div>
-</footer>
+  <div class="footer__bottom"><span>© 2026 Centralia Sàrl (en constitution)</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Protection des données</a></span></div>
+</div></footer>
 </body>
 </html>

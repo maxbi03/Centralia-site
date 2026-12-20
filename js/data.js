@@ -1,76 +1,58 @@
 /* =====================================================================
-   DONNÉES DU SITE : c'est ici que tu modifies les infos sans toucher au design.
+   DONNÉES DU SITE : modifie ici les magasins, les offres et les contacts.
    ===================================================================== */
-
 window.CENTRALIA = {
-  /* Statut d'ouverture.
-     live: false  -> le bandeau affiche « Ouverture prévue … » (avant le lancement)
-     live: true   -> le bandeau calcule « Ouvert / Fermé » en direct selon les horaires */
-  live: false,
-  openingLabel: "2027",
-  open:  "06:00",
-  close: "23:00",
   timezone: "Europe/Zurich",
 
-  /* Repères techniques (affichés dans la barre du haut et la carte) */
-  place: "Tatroz · 1617 Attalens · FR",
-  lat: 46.52,
-  lon: 6.86,
-  altitude: "≈ 780 m",
-  fridge: "2–5 °C",
+  /* Assistance téléphonique : laisse vide tant que le numéro n'existe pas.
+     Exemple : phone: "+41 21 000 00 00"  (le numéro s'affichera partout sur le site) */
+  phone: "",
+  email: "contact@centralia.ch",
 
-  /* Petits widgets « application » (accueil). Valeurs d'aperçu jusqu'à l'ouverture. */
-  widgets: {
-    bread: "Livré à 06:30",
-    lockers: "En préparation",
-    payment: "TWINT · Carte"
-  },
-
-  /* Image par catégorie de produit (remplace par tes photos : images/produits/xxx.jpg).
-     Un produit peut aussi avoir son propre champ  photo: "images/produits/pain.jpg"  */
-  categoryImages: {
-    "Boulangerie": "images/produit-boulangerie.svg",
-    "Laitier":     "images/produit-laitier.svg",
-    "Légumes":     "images/produit-legumes.svg",
-    "Viande":      "images/produit-viande.svg",
-    "Épicerie":    "images/produit-epicerie.svg",
-    "Boissons":    "images/produit-boissons.svg"
-  },
-  /* Nombre de produits affichés avant « Voir toute la sélection » */
-  productsShown: 6,
-
-  /* Les fermes de la page d'accueil (fiches d'exemple à remplacer) */
-  farms: [
-    { name: "Ferme laitière de la vallée", place: "Veveyse (FR)", km: 1.8,
-      specialty: "Lait cru, yogourts, crème",
-      story: "Un troupeau qui pâture à quelques minutes de l'épicerie. Le lait est livré le matin même." },
-    { name: "Ferme maraîchère", place: "Veveyse (FR)", km: 4.6,
-      specialty: "Légumes de saison, pommes de terre",
-      story: "Des légumes cueillis la veille, avec la terre encore dessus. Ce qui ne pousse pas ici n'est pas sur l'étal." },
-    { name: "Fromagerie d'alpage", place: "Préalpes fribourgeoises", km: 11.5,
-      specialty: "Gruyère d'alpage, beurre de chalet",
-      story: "Des meules fabriquées en été sur l'alpe, puis affinées lentement en cave." }
+  /* ---------------- Magasins ----------------
+     live: false -> « Ouverture … » ; live: true -> statut Ouvert/Fermé calculé en direct.
+     example: true -> format d'exemple (pas un vrai magasin), affiché comme tel. */
+  stores: [
+    {
+      id: "tatroz", name: "Épicerie de Tatroz", village: "Tatroz", canton: "FR",
+      address: "Tatroz, 1617 Attalens", addressNote: "Adresse exacte communiquée à l'ouverture",
+      npa: ["1617", "1616"], keywords: ["tatroz", "attalens", "veveyse"],
+      live: false, opening: "2027", open: "06:00", close: "23:00",
+      network: "La Petite Épicerie",
+      services: ["Produits frais & locaux", "Paiement TWINT ou carte", "Casiers réfrigérés (prévu)"]
+    },
+    { id: "centre", example: true, name: "Épicerie du Centre", village: "Village à définir", canton: "VD/FR",
+      services: ["Dépôt de pain du matin", "Casiers réfrigérés", "Place de parc"],
+      note: "Format pour un centre de village, à côté de l'administration ou de l'église." },
+    { id: "gare", example: true, name: "Épicerie de la Gare", village: "Village à définir", canton: "VD/FR",
+      services: ["Ouvert dès 06h00 pour les pendulaires", "Casiers à colis", "Café à emporter"],
+      note: "Format pour une halte ferroviaire ou un arrêt de bus fréquenté." },
+    { id: "hameau", example: true, name: "Épicerie du Hameau", village: "Village à définir", canton: "VD/FR",
+      services: ["Petit format, essentiels du quotidien", "Livraison aux aînés", "Produits de la ferme voisine"],
+      note: "Petit format pour les hameaux sans aucun commerce." }
   ],
 
-  /* La mercuriale (l'étal du moment).
-     stock : "ok" = en stock · "low" = bientôt épuisé · "out" = épuisé */
-  products: [
-    { name: "Pain au levain 600 g",      farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "ok"  },
-    { name: "Tresse au beurre",          farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "low" },
-    { name: "Croissants (sa–di)",        farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "out" },
-    { name: "Lait cru 1 L",              farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok", photo: "images/produit-lait.svg" },
-    { name: "Yogourt nature",            farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok", photo: "images/produit-lait.svg" },
-    { name: "Gruyère d'alpage 250 g",    farm: "Fromagerie d'alpage",         cat: "Laitier",     km: 11.5, stock: "ok"  },
-    { name: "Beurre de chalet",          farm: "Fromagerie d'alpage",         cat: "Laitier",     km: 11.5, stock: "low" },
-    { name: "Carottes en botte",         farm: "Ferme maraîchère",            cat: "Légumes",     km: 4.6,  stock: "ok"  },
-    { name: "Pommes de terre 1 kg",      farm: "Ferme maraîchère",            cat: "Légumes",     km: 4.6,  stock: "ok"  },
-    { name: "Salade de saison",          farm: "Ferme maraîchère",            cat: "Légumes",     km: 4.6,  stock: "low" },
-    { name: "Pommes Gala",               farm: "Verger de la Riviera",        cat: "Légumes",     km: 9.0,  stock: "ok"  },
-    { name: "Saucisse aux choux",        farm: "Boucherie artisanale",        cat: "Viande",      km: 7.4,  stock: "ok"  },
-    { name: "Viande séchée",             farm: "Boucherie artisanale",        cat: "Viande",      km: 7.4,  stock: "low" },
-    { name: "Miel de montagne",          farm: "Rucher des Préalpes",         cat: "Épicerie",    km: 6.0,  stock: "ok"  },
-    { name: "Pâtes artisanales",         farm: "Atelier de pâtes",            cat: "Épicerie",    km: 15.0, stock: "ok"  },
-    { name: "Jus de pomme 1 L",          farm: "Verger de la Riviera",        cat: "Boissons",    km: 9.0,  stock: "ok"  },
-    { name: "Chasselas de Lavaux",       farm: "Vigneron de Lavaux",          cat: "Boissons",    km: 12.0, stock: "out" }
+  /* ---------------- Offres de la semaine (prix indicatifs d'exemple) ---------------- */
+  offerTabs: ["Produits frais", "Boulangerie du matin", "Paniers famille", "Terroir local"],
+  offers: [
+    { tab: "Produits frais", name: "Lait entier pasteurisé", unit: "1 L", origin: "Fribourg", producer: "Laiterie de la région", price: 1.95, img: "images/produit-lait.svg" },
+    { tab: "Produits frais", name: "Carottes de saison", unit: "1 kg", origin: "Fribourg", producer: "Ferme maraîchère", price: 2.90, img: "images/produit-legumes.svg" },
+    { tab: "Produits frais", name: "Yogourt nature", unit: "4 × 125 g", origin: "Vaud", producer: "Ferme laitière", price: 3.40, img: "images/produit-lait.svg" },
+    { tab: "Produits frais", name: "Pommes Gala", unit: "1 kg", origin: "Vaud", producer: "Verger de la Riviera", price: 3.80, img: "images/produit-boissons.svg" },
+
+    { tab: "Boulangerie du matin", name: "Pain mi-blanc", unit: "500 g", origin: "Fribourg", producer: "Boulangerie du village", price: 3.20, img: "images/produit-boulangerie.svg", badge: "Livré à 06h30" },
+    { tab: "Boulangerie du matin", name: "Pain au levain", unit: "600 g", origin: "Fribourg", producer: "Boulangerie du village", price: 5.20, img: "images/produit-boulangerie.svg", badge: "Livré à 06h30" },
+    { tab: "Boulangerie du matin", name: "Tresse au beurre", unit: "400 g", origin: "Fribourg", producer: "Boulangerie du village", price: 4.90, img: "images/produit-boulangerie.svg", badge: "Week-end" },
+    { tab: "Boulangerie du matin", name: "Croissants au beurre", unit: "4 pièces", origin: "Vaud", producer: "Boulangerie de la Riviera", price: 5.60, img: "images/produit-boulangerie.svg" },
+
+    { tab: "Paniers famille", name: "Panier petit-déjeuner", unit: "4 personnes", origin: "Suisse", producer: "Sélection Centralia", price: 24.50, img: "images/produit-epicerie.svg", badge: "Offre famille" },
+    { tab: "Paniers famille", name: "Panier légumes de la semaine", unit: "≈ 4 kg", origin: "Fribourg", producer: "Ferme maraîchère", price: 22.00, img: "images/produit-legumes.svg", badge: "Offre famille" },
+    { tab: "Paniers famille", name: "Panier raclette", unit: "4 personnes", origin: "Fribourg", producer: "Fromagerie d'alpage", price: 39.00, img: "images/produit-laitier.svg", badge: "Offre famille" },
+    { tab: "Paniers famille", name: "Panier goûter des enfants", unit: "6 portions", origin: "Suisse", producer: "Sélection Centralia", price: 12.90, img: "images/produit-boissons.svg", badge: "Offre famille" },
+
+    { tab: "Terroir local", name: "Gruyère d'alpage", unit: "250 g", origin: "Fribourg", producer: "Fromagerie d'alpage", price: 7.90, img: "images/produit-laitier.svg" },
+    { tab: "Terroir local", name: "Miel de montagne", unit: "500 g", origin: "Fribourg", producer: "Rucher des Préalpes", price: 14.50, img: "images/produit-epicerie.svg" },
+    { tab: "Terroir local", name: "Saucisse aux choux", unit: "≈ 400 g", origin: "Vaud", producer: "Boucherie artisanale", price: 11.80, img: "images/produit-viande.svg" },
+    { tab: "Terroir local", name: "Jus de pomme", unit: "1 L", origin: "Vaud", producer: "Verger de la Riviera", price: 3.90, img: "images/produit-boissons.svg" }
   ]
 };
