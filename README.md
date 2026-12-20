@@ -20,7 +20,7 @@ Design « Enseigne suisse moderne & nature » :
 
 | Réglage | Effet |
 |---|---|
-| `phone` | **Numéro d'assistance.** Vide tant qu'il n'existe pas : le site affiche « bientôt ». Dès qu'il est rempli, il apparaît partout et se compose d'un clic. |
+| `phone` | **Numéro d'assistance** (barre du haut et pied de page). Vide tant qu'il n'existe pas : le site affiche « bientôt ». Dès qu'il est rempli, il apparaît partout et se compose d'un clic. |
 | `stores` | Magasins. `live: true` à l'ouverture pour le statut Ouvert/Fermé en direct. `npa` et `keywords` servent à la recherche. `example: true` signale un format d'exemple. |
 | `offerTabs`, `offers` | Onglets et cartes des offres de la semaine : nom, unité, canton, producteur, prix, image, badge. |
 

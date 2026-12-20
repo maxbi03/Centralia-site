@@ -17,18 +17,25 @@
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar"><div class="container topbar__inner">
-  <div class="store-picker"><label for="store-select">Votre magasin :</label><select id="store-select" data-store-select><option>Tatroz (FR)</option></select><span data-store-status><span class="status status--soon"><span class="status__dot"></span>Ouverture 2027 · 7j/7</span></span></div>
-  <a class="topbar__help" href="aide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Assistance &amp; aide seniors</a>
+<header>
+<div class="utility"><div class="container utility__inner">
+  <div class="utility__store">
+    <span>Magasin sélectionné :</span><b data-store-village>Tatroz</b><span class="utility__sep">—</span><span class="utility__state" data-store-line>Ouverture prévue en 2027</span>
+    <button class="utility__change" id="store-change" type="button" aria-expanded="false" aria-controls="store-panel">Changer</button>
+    <div class="utility__panel" id="store-panel" hidden></div>
+  </div>
+  <nav class="utility__links" aria-label="Aide"><a href="aide.html">Aide &amp; accès seniors</a><a data-phone-link href="aide.html#contact">Assistance :<span class="mono" data-phone data-phone-empty="bientôt">bientôt</span></a></nav>
 </div></div>
-<header class="header"><div class="container header__inner">
-  <a class="logo" href="index.html" aria-label="Centralia, accueil"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#1B4332"/><path d="M8 30l9-15 5.5 9 3.5-5.5L34 30z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="31" cy="11" r="3.6" fill="#E09F3E"/></svg><span class="logo__txt"><span class="logo__name">Centralia</span><span class="logo__tag">Épiceries de village · 7j/7</span></span></a>
+<div class="brandbar"><div class="container brandbar__inner">
+  <a class="logo" href="index.html" aria-label="Centralia, accueil"><span class="logo__mark" aria-hidden="true"></span><span class="logo__name">Centralia<small>Épiceries de village · 7j/7</small></span></a>
+  <nav class="menu" id="menu" aria-label="Menu principal"><a href="index.html#magasins">Nos magasins</a><a href="index.html#produits">Nos produits</a><a href="index.html#comment">Comment ça marche ?</a><a href="producteurs.html">Producteurs suisses</a><a class="menu__cta" href="index.html#trouver">Trouver un magasin</a><a class="menu__cta menu__cta--alt" href="communes.html">Ouvrir un point de vente</a></nav>
+  <div class="brandbar__cta"><a class="btn btn--primary btn--square" href="index.html#trouver">Trouver un magasin</a></div>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
-  <nav class="menu" id="menu" aria-label="Menu principal"><a href="index.html#magasins">Nos magasins</a><a href="index.html#produits">Nos produits</a><a href="index.html#comment">Comment ça marche ?</a><a href="producteurs.html">Producteurs suisses</a><a href="communes.html">Ouvrir un point de vente</a><a class="btn btn--ambre" href="index.html#trouver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Trouver mon magasin</a></nav>
-</div></header>
+</div></div>
+</header>
 <main id="contenu">
 <section class="page-hero"><div class="container page-hero__grid">
-  <div><div class="crumbs"><a href="index.html">Accueil</a> › Assistance &amp; aide</div><h1>Faire ses courses chez nous, expliqué simplement.</h1><p class="lead">Vous découvrez les épiceries autonomes ? Voici tout ce qu'il faut savoir, étape par étape. Et si une question reste, appelez-nous ou écrivez-nous.</p></div><div><div class="card card--bois"><h3>Parler à quelqu'un</h3><p>Téléphone : <a data-phone data-phone-empty="bientôt disponible">bientôt disponible</a></p><p>E-mail : <a href="mailto:contact@centralia.ch">contact@centralia.ch</a></p></div></div>
+  <div><div class="crumbs"><a href="index.html">Accueil</a> › Aide &amp; accès seniors</div><h1>Faire ses courses chez nous, expliqué simplement.</h1><p class="lead">Vous découvrez les épiceries autonomes ? Voici tout ce qu'il faut savoir, étape par étape. Et si une question reste, appelez-nous ou écrivez-nous.</p></div><div><div class="card card--bois" id="contact"><h3>Parler à quelqu'un</h3><p>Téléphone : <a data-phone data-phone-empty="bientôt disponible">bientôt disponible</a></p><p>E-mail : <a href="mailto:contact@centralia.ch">contact@centralia.ch</a></p></div></div>
 </div></section><section class="section "><div class="container"><div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Votre première visite</span><h2>Pas à pas.</h2></div></div><div class="how">
   <div class="how__step"><span class="how__num">1</span><h3>Je m'inscris une seule fois</h3><p>Avec l'aide d'un gérant lors des permanences d'accueil, ou dans l'application. On vous explique tout sur place.</p></div>
   <div class="how__step"><span class="how__num">2</span><h3>J'ouvre la porte</h3><p>Je présente ma carte bancaire, mon badge ou mon téléphone devant le lecteur. Un voyant vert s'allume, la porte s'ouvre.</p></div>
@@ -46,18 +53,30 @@
   <details><summary>D'où viennent les produits ?</summary><p>En priorité des fermes et artisans de la région. L'origine et le canton sont indiqués sur nos offres.</p></details>
 </div></div></section>
 </main>
-<section class="helpline" aria-label="Assistance téléphonique"><div class="container helpline__inner">
-  <div class="helpline__txt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></svg><div><strong>Besoin d'aide ? Appelez-nous.</strong>Une vraie personne vous répond, sans menu compliqué.</div></div>
-  <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><a class="helpline__num" data-phone data-phone-empty="Numéro d'assistance : bientôt">Numéro d'assistance : bientôt</a><a class="btn btn--primary" href="aide.html">Lire l'aide</a></div>
-</div></section>
 <footer class="footer"><div class="container">
-  <div class="footer__grid">
-    <div><a class="logo" href="index.html" aria-label="Centralia, accueil"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#1B4332"/><path d="M8 30l9-15 5.5 9 3.5-5.5L34 30z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="31" cy="11" r="3.6" fill="#E09F3E"/></svg><span class="logo__txt"><span class="logo__name">Centralia</span><span class="logo__tag">Épiceries de village · 7j/7</span></span></a><p>Des épiceries autonomes ouvertes 7j/7 au cœur des villages suisses, avec les produits des fermes voisines. Premier magasin à Tatroz (FR), dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p></div>
-    <div><h4>Faire ses courses</h4><ul><li><a href="index.html#magasins">Nos magasins</a></li><li><a href="index.html#produits">Nos produits</a></li><li><a href="index.html#comment">Comment ça marche ?</a></li><li><a href="services.html">Services du village</a></li></ul></div>
-    <div><h4>Aide</h4><ul><li><a href="aide.html">Assistance &amp; aide seniors</a></li><li><a href="aide.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Nous écrire</a></li><li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li></ul></div>
-    <div><h4>Entreprise</h4><ul><li><a href="communes.html">Communes : accueillir un magasin</a></li><li><a href="producteurs.html">Producteurs : vendre chez nous</a></li><li><a href="contact.html?sujet=emploi">Travailler avec nous</a></li><li><a href="a-propos.html">Qui sommes-nous ?</a></li></ul></div>
+  <div class="f-top">
+    <div class="f-help">
+      <div class="f-help__txt"><span class="f-label">Ligne d'assistance</span><p>Une question devant la porte ou besoin d'un badge physique ? Notre équipe, basée en Suisse, vous répond par téléphone, 7j/7 de 06h à 23h.</p></div>
+      <div class="f-help__num"><span class="big" data-phone data-phone-empty="Numéro communiqué à l'ouverture">Numéro communiqué à l'ouverture</span><span class="f-help__hours">7j/7 · 06:00 – 23:00 · ou <a href="mailto:contact@centralia.ch">contact@centralia.ch</a></span></div>
+    </div>
   </div>
-  <div class="footer__bottom"><span>© 2026 Centralia Sàrl (en constitution)</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Protection des données</a></span></div>
+  <div class="f-grid">
+    <div class="f-col"><span class="f-label">01</span><h4>L'enseigne &amp; nos engagements</h4><ul>
+      <li><a href="a-propos.html">Qui sommes-nous ?</a></li><li><a href="index.html#engagements">Nos engagements</a></li><li><a href="producteurs.html">Producteurs suisses</a></li><li><a href="contact.html?sujet=emploi">Travailler avec nous</a></li></ul></div>
+    <div class="f-col"><span class="f-label">02</span><h4>Nos magasins &amp; ouverture d'un point de vente</h4><ul>
+      <li><a href="index.html#magasins">Le réseau de magasins</a></li><li><a href="index.html#trouver">Trouver un magasin</a></li><li><a href="communes.html">Communes : accueillir un magasin</a></li><li><a href="services.html">Services du village</a></li></ul></div>
+    <div class="f-col"><span class="f-label">03</span><h4>Informations pratiques &amp; accès seniors</h4><ul>
+      <li><a href="index.html#comment">Comment ça marche ?</a></li><li><a href="aide.html">Aide &amp; accès seniors</a></li><li><a href="aide.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Nous écrire</a></li></ul></div>
+    <div class="f-col f-news"><span class="f-label">Lettre d'information</span><h4>Les offres familles de la semaine</h4>
+      <p>Une fois par semaine : les offres familles et les nouvelles de votre magasin.</p>
+      <form id="newsletter" novalidate><label class="sr" for="nl-mail">Votre adresse e-mail</label><input id="nl-mail" name="mail" type="email" autocomplete="email" placeholder="votre@adresse.ch" required><button type="submit">S'inscrire</button></form>
+      <small>Envoi hebdomadaire dès l'ouverture. Désinscription en un clic.</small></div>
+  </div>
+  <div class="f-sign">
+    <span class="f-sign__made"><span class="logo__mark" aria-hidden="true"></span>Conçu et approvisionné en Suisse</span>
+    <span class="lang" role="group" aria-label="Langue"><a href="index.html" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="de" title="Bientôt disponible">DE</span><span aria-disabled="true" lang="it" title="Bientôt disponible">IT</span></span>
+    <span class="f-legal"><span>© 2026 Centralia Sàrl (en constitution)</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Protection des données</a></span>
+  </div>
 </div></footer>
 </body>
 </html>

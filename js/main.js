@@ -24,16 +24,16 @@
   var toMin = function (t) { var a = t.split(":"); return +a[0] * 60 + +a[1]; };
   var hhmm = function (t) { return t.replace(":", "h"); };
   function statusOf(s) {
-    if (s.example) return { cls: "status--example", label: "Format d'exemple · recherche de commune" };
-    var range = hhmm(s.open) + " – " + hhmm(s.close);
-    if (!s.live) return { cls: "status--soon", label: "Ouverture " + s.opening + " · 7j/7", range: range };
+    if (s.example) return { cls: "status--example", a: "Format d'exemple", b: "Recherche de commune", line: "" };
+    var range = s.open + " – " + s.close;
+    if (!s.live) return { cls: "status--soon", a: "Ouverture " + s.opening, b: range, line: "Ouverture prévue en " + s.opening, st: "" };
     var m = zurichMinutes(), open = m >= toMin(s.open) && m < toMin(s.close);
-    return open ? { cls: "status--open", label: "Ouvert 7j/7", range: range } : { cls: "status--closed", label: "Fermé · ouvre à " + hhmm(s.open), range: range };
+    return open ? { cls: "status--open", a: "Ouvert 7j/7", b: range, line: "Ouvert jusqu'à " + hhmm(s.close), st: "is-open" }
+                : { cls: "status--closed", a: "Fermé", b: "Ouvre à " + s.open, line: "Fermé · ouvre à " + hhmm(s.open), st: "is-closed" };
   }
-  function statusHTML(s) {
+  function statusHTML(s, extra) {
     var st = statusOf(s);
-    return '<span class="status-wrap"><span class="status ' + st.cls + '"><span class="status__dot" aria-hidden="true"></span>' + esc(st.label) + '</span>' +
-      (st.range ? '<span class="status__range">' + esc(st.range) + '</span>' : "") + '</span>';
+    return '<span class="status ' + st.cls + (extra ? " " + extra : "") + '"><span><span class="status__sq" aria-hidden="true"></span>' + esc(st.a) + "</span><span>" + esc(st.b) + "</span></span>";
   }
 
   /* ---------- Magasin choisi ---------- */
@@ -46,7 +46,11 @@
   }
   function paintStore() {
     if (!current) return;
-    $$("[data-store-status]").forEach(function (el) { el.innerHTML = statusHTML(current); });
+    $$("[data-store-status]").forEach(function (el) { el.innerHTML = statusHTML(current, el.hasAttribute("data-dark") ? "status--on-dark" : ""); });
+    var st = statusOf(current);
+    $$("[data-store-line]").forEach(function (el) { el.textContent = st.line; el.className = "utility__state " + (st.st || ""); });
+    $$("[data-store-village]").forEach(function (el) { el.textContent = current.village; });
+    $$("[data-store-pick]").forEach(function (b) { b.setAttribute("aria-current", b.getAttribute("data-store-pick") === current.id ? "true" : "false"); });
     $$("[data-store-name]").forEach(function (el) { el.textContent = current.name; });
     $$("[data-store-address]").forEach(function (el) { el.textContent = current.address; });
     $$("[data-store-hours]").forEach(function (el) { el.textContent = current.open + " – " + current.close; });
@@ -55,11 +59,15 @@
     $$("select[data-store-select]").forEach(function (sel) { sel.value = current.id; });
   }
   function picker() {
-    $$("select[data-store-select]").forEach(function (sel) {
-      sel.innerHTML = real.map(function (s) { return '<option value="' + esc(s.id) + '">' + esc(s.village) + " (" + esc(s.canton) + ")</option>"; }).join("") +
-        '<option value="" disabled>Autres villages : bientôt</option>';
-      sel.addEventListener("change", function () { if (sel.value) setStore(sel.value); });
-    });
+    var btn = $("#store-change"), panel = $("#store-panel");
+    if (btn && panel) {
+      panel.innerHTML = real.map(function (s) { return '<button type="button" data-store-pick="' + esc(s.id) + '">' + esc(s.name) + "<small>" + esc(s.canton) + "</small></button>"; }).join("") +
+        "<span>Autres villages : bientôt</span>";
+      btn.addEventListener("click", function () { var o = panel.hidden; panel.hidden = !o; btn.setAttribute("aria-expanded", o); });
+      panel.addEventListener("click", function (e) { var b = e.target.closest("[data-store-pick]"); if (!b) return; setStore(b.getAttribute("data-store-pick")); panel.hidden = true; btn.setAttribute("aria-expanded", "false"); });
+      document.addEventListener("click", function (e) { if (!panel.hidden && !e.target.closest(".utility__store")) { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); } });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); } });
+    }
     paintStore();
     setInterval(paintStore, 30000);
   }
@@ -126,7 +134,7 @@
   /* ---------- Téléphone d'assistance ---------- */
   function phone() {
     $$("[data-phone]").forEach(function (el) {
-      if (D.phone) { el.textContent = D.phone; if (el.tagName === "A") el.href = "tel:" + D.phone.replace(/\s/g, ""); }
+      if (D.phone) { el.textContent = D.phone; el.classList.remove("is-empty"); if (el.tagName === "A") el.href = "tel:" + D.phone.replace(/\s/g, ""); }
       else { el.textContent = el.getAttribute("data-phone-empty") || "Numéro communiqué à l'ouverture"; el.classList.add("is-empty"); if (el.tagName === "A") el.removeAttribute("href"); }
     });
   }
@@ -151,5 +159,14 @@
     });
   }
 
-  picker(); finder(); network(); offers(); phone(); menu(); contact();
+  function newsletter() {
+    var f = $("#newsletter"); if (!f) return;
+    f.addEventListener("submit", function (e) {
+      e.preventDefault(); if (!f.reportValidity()) return;
+      location.href = "mailto:" + (D.email || "") + "?subject=" + encodeURIComponent("Inscription : lettre d'information") +
+        "&body=" + encodeURIComponent("Merci de m'inscrire à la lettre d'information hebdomadaire.\nAdresse : " + f.mail.value);
+    });
+  }
+
+  newsletter(); picker(); finder(); network(); offers(); phone(); menu(); contact();
 })();
