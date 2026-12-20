@@ -3,159 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Centralia · Épicerie de Tatroz, ouverte 7j/7</title>
-<meta name="description" content="L'épicerie de Tatroz, ouverte 7j/7 en accès libre, avec des produits des fermes du coin. Un projet Centralia, en partenariat avec La Petite Épicerie.">
-<meta property="og:title" content="Centralia · Épicerie de Tatroz, ouverte 7j/7">
-<meta property="og:description" content="L'épicerie de Tatroz, ouverte 7j/7 en accès libre, avec des produits des fermes du coin. Un projet Centralia, en partenariat avec La Petite Épicerie.">
+<title>Centralia · L'épicerie de Tatroz, ouverte 7j/7</title>
+<meta name="description" content="L'épicerie autonome de Tatroz, ouverte 7j/7 de 6h à 23h, avec les produits des fermes voisines. Un projet Centralia, dans le réseau La Petite Épicerie.">
+<meta property="og:title" content="Centralia · L'épicerie de Tatroz, ouverte 7j/7">
+<meta property="og:description" content="L'épicerie autonome de Tatroz, ouverte 7j/7 de 6h à 23h, avec les produits des fermes voisines. Un projet Centralia, dans le réseau La Petite Épicerie.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1A241B">
+<meta name="theme-color" content="#1E3A2F">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/data.js" defer></script>
 <script src="js/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar">
-  <div class="topbar__group">
-    <span class="mono live"><span class="live__dot" aria-hidden="true"></span><span data-status>Ouverture prévue 2027 — 7J/7</span></span>
-  </div>
-  <div class="topbar__group">
-    <span class="mono topbar__group--hide-sm" data-coords>46.52°N · 6.86°E</span>
-    <span class="mono topbar__group--hide-sm" data-alt>Alt. ≈ 780 m</span>
-    <span class="mono">Tatroz <span data-clock>--:--:--</span></span>
-  </div>
-</div>
-<header class="header">
-  <div class="wrap header__inner">
-    <div class="brand">
-      <a class="brand__link" href="index.html" aria-label="Centralia, accueil"><span class="brand__name">Centralia</span><span class="brand__sub">Épicerie de Tatroz · 7j/7</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu </button>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
+    <nav class="nav__links" id="nav-links" aria-label="Navigation principale"><a href="index.html#concept">Le concept</a><a href="index.html#produits">Produits</a><a href="index.html#village">Infos pratiques</a><a href="services.html">Services</a><a href="communes.html">Communes</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a></nav>
+    <div class="nav__right">
+      <span class="pill pill--ambre" data-pill><span class="pill__dot"></span>Ouverture 2027 · 06h–23h</span>
+      <a class="btn btn--primary" href="index.html#concept">Comment entrer ?</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-    <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html" aria-current="page">Épicerie</a><a href="index.html#etal">L'étal</a><a href="index.html#fermes">Fermes</a><a href="index.html#acces">Accès</a><a href="services.html">Services</a><a href="communes.html">Communes</a><a href="a-propos.html">À propos</a><a class="nav__cta" href="contact.html">Contact</a></nav>
   </div>
 </header>
 <main id="contenu">
-<div class="wrap">
-<section class="row">
-  <div class="cell c-7 t-12 tall" style="display:flex;flex-direction:column;justify-content:space-between">
-    <div class="hero__meta"><span class="sec-num"><b>§01</b> — Épicerie de village · Tatroz (FR)</span><span class="tag tag--signal">7j/7</span></div>
-    <h1 class="display hero__title">Le village,<br>ouvert tous<br>les jours<span class="red">.</span></h1>
-    <div>
-      <p class="lede hero__lede">Une épicerie en libre-service, des produits <em>qui viennent de la colline d'en face</em>, et des gérants du coin. Premier point de vente Centralia, dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p>
-      <div class="btn-row"><a class="btn btn--solid" href="#etal">Voir l'étal</a><a class="btn" href="#acces">Accès &amp; horaires</a></div>
+<section class="hero"><div class="container hero__grid">
+  <div>
+    <span class="kicker">Tatroz · Veveyse (FR)</span>
+    <h1 style="margin-top:18px">L'épicerie du village, <em>ouverte tous les jours.</em></h1>
+    <p class="lead">Des produits des fermes voisines, une porte qui s'ouvre avec votre téléphone, et des gérants du coin. Simple, rassurant, à deux pas de chez vous.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="#village">Infos pratiques <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost" href="#produits">Voir les produits</a>
+    </div>
+    <div class="facts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><b data-hours style="font-weight:400">06:00 – 23:00</b></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>7 jours sur 7</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg>TWINT · Carte</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l6.5-11 4 6.5 2.5-4L21 19z"/><path d="M8 10.5l1.5 1.5 1.5-1.5"/></svg>alt. <b data-alt style="font-weight:400">≈ 780 m</b></span>
     </div>
   </div>
-  <div class="cell c-5 t-12 no-pad"><figure class="hero__figure" style="margin:0"><img src="images/hero-etal.svg" alt="Illustration : pain au levain, fromage d'alpage, lait et légumes de saison sur une planche en bois" width="800" height="1000"></figure></div>
-</section>
-
-<section class="row" id="comment">
-  <div class="cell c-3 t-12 sec-head"><div class="sec-num"><b>§02</b> — Comment ça marche ?</div><p class="muted" style="margin:0;font-size:17px">Pas de caisse, pas de file. Tout est pensé pour que ce soit simple, même la première fois.</p></div>
-  <div class="cell c-2 t-6 how__step"><span class="how__num">1</span><span class="h-m">Entrez</span><p>Ouvrez la porte avec l'application du réseau (QR code ou Bluetooth) ou votre carte, à l'entrée.</p></div>
-  <div class="cell c-2 t-6 how__step"><span class="how__num">2</span><span class="h-m">Servez-vous</span><p>Frais, sec, boissons, hygiène : prenez le temps, personne ne vous presse.</p></div>
-  <div class="cell c-2 t-6 how__step"><span class="how__num">3</span><span class="h-m">Payez</span><p>TWINT ou carte, au terminal ou dans l'app. Le ticket arrive sur votre téléphone.</p></div>
-  <div class="cell c-3 t-6"><ul class="spec">
-    <li><span>Accès libre</span><b data-hours>06:00–23:00</b></li>
-    <li><span>Jours</span><b>7 / 7</b></li>
-    <li><span>Frigo (consigne)</span><b data-fridge>2–5 °C</b></li>
-    <li><span>Paiement</span><b>TWINT · Carte</b></li>
-    <li><span>Aide</span><b>Gérants joignables</b></li>
-  </ul></div>
-</section>
-
-<section class="row" id="etal">
-  <div class="cell c-4 t-12 sec-head"><div class="sec-num"><b>§03</b> — L'étal du moment</div><span class="label" id="merc-count"></span></div>
-  <div class="cell c-8 t-12 stack"><h2 class="h-l">La mercuriale.</h2><p class="lede">Ce qu'il y a sur les rayons, d'où ça vient, et combien de kilomètres ça a fait. Consultez-la avant de passer.</p></div>
-</section>
-<section class="row">
-  <div class="cell c-12 no-pad">
-    <div class="filters" id="merc-filters" role="group" aria-label="Filtrer par catégorie"></div>
-    <table class="merc">
-      <thead><tr><th scope="col">Produit</th><th scope="col">Ferme d'origine</th><th scope="col">Catégorie</th><th scope="col" style="text-align:right">Distance</th><th scope="col">Disponibilité</th></tr></thead>
-      <tbody id="merc-body"></tbody>
-    </table>
-    <noscript><p style="padding:16px">Activez JavaScript pour afficher la mercuriale.</p></noscript>
-    <div class="merc-note"><span>Mercuriale d'exemple : les stocks seront reliés au système de l'épicerie à l'ouverture.</span><span>Distances à vol d'oiseau</span></div>
+  <div class="hero__media">
+    <div class="photo photo--hero"><img src="images/hero-village.svg" alt="Illustration : l'épicerie en bois au pied des Préalpes, avec un panneau de randonnée jaune" width="1200" height="900"><span class="photo__tag">Emplacement photo · vitrine du village</span></div>
+    <aside class="widget widget--float" aria-label="État de l'épicerie">
+      <div class="widget__head"><span class="widget__title">Épicerie de Tatroz</span><span class="widget__clock" data-clock>--:--</span></div>
+      <div class="widget__row"><span>Statut</span><b data-status-short class="soon">Ouverture 2027</b></div>
+      <div class="widget__row"><span>Accès libre</span><b data-hours>06:00 – 23:00</b></div>
+      <div class="widget__row"><span>Pain frais du jour</span><b class="ok" data-bread>Livré à 06:30</b></div>
+      <div class="widget__row"><span>Casiers connectés</span><b class="soon" data-lockers>En préparation</b></div>
+      <div class="widget__note">APERÇU · DONNÉES EN DIRECT À L'OUVERTURE</div>
+    </aside>
   </div>
-</section>
-
-<section class="row" id="fermes">
-  <div class="cell c-4 t-12 sec-head"><div class="sec-num"><b>§04</b> — Les fermes du coin</div><span class="label">Producteurs en cours de sélection</span></div>
-  <div class="cell c-8 t-12 stack"><h2 class="h-l">Trois fermes, <span class="serif-it" style="font-family:var(--f-serif);font-weight:400">quelques kilomètres.</span></h2><p class="lede">On connaît les gens qui font ce que vous mangez. Vous produisez dans la région ? <a href="producteurs.html">Rejoignez l'étal</a>.</p></div>
-</section>
-<section class="row" id="farms"></section>
-
-<section class="row" id="acces">
-  <div class="cell c-4 t-12 sec-head"><div class="sec-num"><b>§05</b> — Infos pratiques &amp; accès</div><span class="label" data-place>Tatroz · 1617 Attalens · FR</span></div>
-  <div class="cell c-8 t-12 stack"><h2 class="h-l">Passer à l'épicerie.</h2></div>
-</section>
-<section class="row">
-  <div class="cell c-4 t-12">
-    <dl class="info">
-      <dt>Adresse</dt><dd>Tatroz, 1617 Attalens (FR)<small>Adresse exacte communiquée à l'ouverture.</small></dd>
-      <dt>Horaires</dt><dd>7 jours sur 7 · <span data-hours>06:00–23:00</span><small>Jours fériés compris.</small></dd>
-      <dt>Accès</dt><dd>Application du réseau ou carte<small>Pas de code à recopier : votre accès est personnel. Inscription une seule fois.</small></dd>
-    </dl>
-  </div>
-  <div class="cell c-4 t-12">
-    <dl class="info">
-      <dt>Paiement</dt><dd>TWINT · cartes de débit et de crédit</dd>
-      <dt>Casiers connectés <span class="tag tag--signal" style="margin-left:6px">En préparation</span></dt><dd>Retrait de commandes et de colis<small>Bientôt : commandez, puis récupérez quand vous voulez.</small></dd>
-      <dt>Une question ?</dt><dd><a href="mailto:contact@centralia.ch">contact@centralia.ch</a><small>Les gérants répondent rapidement.</small></dd>
-    </dl>
-  </div>
-  <div class="cell c-4 t-12 no-pad"><div class="plan"><svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-  <rect width="600" height="600" fill="#ECE7DB"/>
-  <g stroke="#1A241B" stroke-opacity=".12"><path d="M0 75H600M0 150H600M0 225H600M0 375H600M0 450H600M0 525H600M75 0V600M150 0V600M225 0V600M375 0V600M450 0V600M525 0V600"/></g>
-  <path d="M-20 420C120 380 220 330 300 300S470 170 640 120" fill="none" stroke="#1A241B" stroke-width="14"/>
-  <path d="M-20 420C120 380 220 330 300 300S470 170 640 120" fill="none" stroke="#F4F1EA" stroke-width="10"/>
-  <path d="M300 300C320 380 330 470 360 640" fill="none" stroke="#1A241B" stroke-width="8"/>
-  <path d="M300 300C320 380 330 470 360 640" fill="none" stroke="#F4F1EA" stroke-width="5"/>
-  <path d="M120 -10C160 90 210 200 300 300" fill="none" stroke="#1A241B" stroke-width="6" stroke-dasharray="2 8" stroke-linecap="round"/>
-  <g fill="#4A6B53" fill-opacity=".35"><rect x="390" y="330" width="120" height="80"/><rect x="60" y="120" width="90" height="140"/><rect x="420" y="470" width="140" height="90"/></g>
-  <path d="M300 0V600M0 300H600" stroke="#D9381E" stroke-width="1"/>
-  <rect x="284" y="284" width="32" height="32" fill="#D9381E"/>
-  <rect x="320" y="250" width="104" height="26" fill="#1A241B"/>
-  <text x="330" y="268" font-family="JetBrains Mono, monospace" font-size="13" fill="#F4F1EA">ÉPICERIE</text>
-</svg><div class="plan__coords mono"><span data-coords>46.52°N · 6.86°E</span><br><span data-alt>Alt. ≈ 780 m</span></div></div></div>
-</section>
-
-<section class="row">
-  <div class="cell c-4 t-12 sec-head"><div class="sec-num"><b>§06</b> — Au-delà de l'épicerie</div><span class="label">Projet Centralia</span></div>
-  <div class="cell c-8 t-12 stack"><h2 class="h-l">L'épicerie est le socle. Le reste suit.</h2><p class="lede">Autour de chaque épicerie, nous ajoutons pas à pas les services qui manquent au village, avec les habitants et la commune.</p></div>
-</section>
-<section class="row items-wrap"><div class="cell c-12 no-pad">
-<div class="items "><a class="item" href="services.html"><div class="item__top"><span class="sec-num">01</span><span class="tag tag--signal">En préparation</span></div><h3>Casiers &amp; colis</h3><p>Vos commandes et colis, retirés quand vous voulez.</p></a><a class="item" href="services.html"><div class="item__top"><span class="sec-num">02</span><span class="tag tag--signal">En préparation</span></div><h3>Livraison</h3><p>Les courses livrées aux personnes qui ne peuvent pas se déplacer.</p></a><a class="item" href="services.html"><div class="item__top"><span class="sec-num">03</span><span class="tag ">À l'étude</span></div><h3>Recharge &amp; mobilité</h3><p>Bornes pour voitures électriques, vélos en libre-service.</p></a></div>
 </div></section>
-<section class="row">
-  <div class="cell c-8 t-12 tall stack"><h2 class="h-l">Votre village pourrait être le prochain.</h2><p class="lede">Élu·e, habitant·e ou producteur·rice : si votre commune a besoin d'un lieu comme celui-ci, parlons-en.</p></div>
-  <div class="cell c-4 t-12 tall" style="display:flex;align-items:flex-end"><div class="btn-row" style="margin:0"><a class="btn btn--solid" href="communes.html">Offre communes</a><a class="btn" href="contact.html?sujet=lieu">Proposer un village</a></div></div>
-</section>
 
-</div>
+<section class="section" id="concept" style="background:#FFFFFF"><div class="container">
+  <div class="section-head"><div><span class="kicker">Le concept 7j/7</span><h2>La technologie au service du village.</h2></div><p class="lead">Pas de caisse ni de file d'attente : l'épicerie fonctionne en libre-service, du matin tôt au soir tard. Et si besoin, les gérants ne sont jamais loin.</p></div>
+  <div class="steps">
+    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><path d="M8 12h8"/></svg></div><span class="step__num">01</span></div><h3>Je scanne ou je badge</h3><p>À l'entrée, l'application du réseau ou votre carte déverrouille la porte. Inscription une seule fois.</p></div>
+    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/><path d="M9 14v3M15 14v3"/></svg></div><span class="step__num">02</span></div><h3>Je fais mes courses</h3><p>Produits frais, épicerie, boissons, hygiène. Prenez votre temps, personne ne vous presse.</p></div>
+    <div class="step"><div class="step__top"><div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></div><span class="step__num">03</span></div><h3>Je paie sans attendre</h3><p>TWINT ou carte, au terminal ou dans l'application. Le ticket arrive sur votre téléphone.</p></div>
+  </div>
+  <div class="concept-foot"><span class="pill" style="background:rgba(46,139,87,.1)"><span class="pill__dot"></span>Accès libre 7j/7</span><span>Accès personnel et sécurisé, en partenariat avec <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</span></div>
+</div></section>
+
+<section class="section" id="produits"><div class="container">
+  <div class="section-head"><div><span class="kicker">Produits &amp; producteurs locaux</span><h2>Ce qui pousse autour, sur nos étagères.</h2></div><p class="lead">Chaque produit affiche sa ferme et la distance jusqu'à l'épicerie. Plus c'est près, mieux c'est.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie"></div>
+  <div class="products" id="products"></div>
+  <noscript><p>Activez JavaScript pour afficher les produits.</p></noscript>
+  <div class="products-foot"><span class="mono" id="count"></span><span class="btn-row"><button class="btn btn--ghost" id="more" type="button">Voir toute la sélection</button><a class="btn btn--ghost" href="producteurs.html">Devenir producteur</a></span></div>
+  <p class="hint" style="margin-top:14px">Sélection d'exemple : producteurs en cours de sélection, disponibilités reliées au stock à l'ouverture.</p>
+</div></section>
+
+<section class="section band" id="village"><div class="container band__grid">
+  <div>
+    <span class="kicker">Au cœur du village</span>
+    <h2 style="margin-top:16px">Un commerce de proximité, comme avant. En plus simple.</h2>
+    <p class="lead" style="margin-top:20px">Quand le dernier magasin ferme, c'est un peu du village qui s'en va. Nous voulons ramener l'essentiel à distance de marche, avec les producteurs d'ici, puis ajouter pas à pas les services qui manquent.</p>
+    <ul class="values">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4-3-6.5-7-6.5 0 4 3 6.5 7 6.5zM12 10c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/></svg><div><strong>Local d'abord</strong><span>Les fermes et artisans de la région ont la meilleure place sur l'étal.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.8 0 4.5 2 4.5 5"/></svg><div><strong>Des gérants du coin</strong><span>Joignables, présents en magasin, à l'écoute de vos demandes.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg><div><strong>Des services qui s'ajoutent</strong><span>Casiers, livraison, recharge : choisis avec les habitants. <a href="services.html" style="color:#F7F5F0">Voir les services</a></span></div></li>
+    </ul>
+  </div>
+  <div class="access">
+    <div class="photo"><img src="images/plan-village.svg" alt="Plan simplifié : l'épicerie au centre du village" width="600" height="400" loading="lazy"></div>
+    <dl class="access__body">
+      <div class="access__row"><dt>ADRESSE</dt><dd>Tatroz, 1617 Attalens (FR)<small>Adresse exacte communiquée à l'ouverture.</small></dd></div>
+      <div class="access__row"><dt>HORAIRES</dt><dd>7j/7 · <span data-hours>06:00 – 23:00</span><small>Jours fériés compris.</small></dd></div>
+      <div class="access__row"><dt>ACCÈS</dt><dd>Application du réseau ou carte<small>Votre accès est personnel : aucun code à recopier.</small></dd></div>
+      <div class="access__row"><dt>CASIERS</dt><dd><span class="pill pill--ambre"><span class="pill__dot"></span>En préparation</span><small>Retrait de commandes et de colis, quand vous voulez.</small></dd></div>
+      <div class="access__row"><dt>CONTACT</dt><dd><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="section" ><div class="container"><div class="cta"><div><h2>Et si votre village était le prochain ?</h2><p class="lead" style="margin:12px 0 0">Élu·e, habitant·e ou producteur·rice : parlons de ce qu'une épicerie comme celle-ci pourrait apporter chez vous.</p></div><div class="btn-row"><a class="btn btn--primary" href="communes.html">Offre communes</a><a class="btn btn--ghost" href="contact.html?sujet=lieu">Proposer un village</a></div></div></div></section>
+
 </main>
 <footer class="footer">
-  <div class="wrap">
-    <div class="row">
-      <div class="cell c-4 t-12">
-        <span class="label">Centralia Sàrl (en constitution)</span>
-        <p>Des épiceries autonomes ouvertes 7j/7 au cœur des villages suisses, et autour d'elles les services dont les habitants ont besoin.</p>
-      </div>
-      <div class="cell c-2 t-6"><span class="label">Épicerie</span><ul>
-        <li><a href="index.html#etal">L'étal</a></li><li><a href="index.html#fermes">Les fermes</a></li><li><a href="index.html#acces">Accès &amp; horaires</a></li></ul></div>
-      <div class="cell c-2 t-6"><span class="label">Centralia</span><ul>
-        <li><a href="services.html">Services</a></li><li><a href="communes.html">Communes</a></li><li><a href="producteurs.html">Producteurs</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
-      <div class="cell c-4 t-12"><span class="label">Contact</span><ul>
-        <li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li><li><a href="contact.html">Formulaire</a></li><li><span data-place>Tatroz · 1617 Attalens · FR</span></li></ul></div>
+  <div class="container">
+    <div class="footer__grid">
+      <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
+        <p>L'épicerie autonome du village, ouverte 7j/7, et autour d'elle les services dont les habitants ont besoin. Premier point de vente à Tatroz, dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p></div>
+      <div><h4>L'épicerie</h4><ul><li><a href="index.html#concept">Le concept 7j/7</a></li><li><a href="index.html#produits">Produits</a></li><li><a href="index.html#village">Infos pratiques</a></li></ul></div>
+      <div><h4>Centralia</h4><ul><li><a href="services.html">Services</a></li><li><a href="communes.html">Communes</a></li><li><a href="producteurs.html">Producteurs</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li><li><a href="contact.html">Formulaire</a></li><li>Tatroz · 1617 Attalens (FR)</li></ul></div>
     </div>
-    <div class="row"><div class="cell c-12 no-pad"><div class="footer__giant" aria-hidden="true">Tatroz<span>.</span>7/7</div></div></div>
-    <div class="footer__legal">
-      <span>© 2026 Centralia</span>
-      <span><span data-coords>46.52°N · 6.86°E</span> · <span data-alt>Alt. ≈ 780 m</span></span>
-      <span>Partenaire réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a></span>
-      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span>
-    </div>
+    <div class="footer__bottom"><span>© 2026 Centralia Sàrl (en constitution)</span><span><span data-coords>46.52° N · 6.86° E</span> · alt. <span data-alt>≈ 780 m</span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span></div>
   </div>
 </footer>
 </body>

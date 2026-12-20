@@ -8,67 +8,42 @@
 <meta property="og:title" content="Page introuvable · Centralia">
 <meta property="og:description" content="Cette page n'existe pas.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1A241B">
+<meta name="theme-color" content="#1E3A2F">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/data.js" defer></script>
 <script src="js/main.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar">
-  <div class="topbar__group">
-    <span class="mono live"><span class="live__dot" aria-hidden="true"></span><span data-status>Ouverture prévue 2027 — 7J/7</span></span>
-  </div>
-  <div class="topbar__group">
-    <span class="mono topbar__group--hide-sm" data-coords>46.52°N · 6.86°E</span>
-    <span class="mono topbar__group--hide-sm" data-alt>Alt. ≈ 780 m</span>
-    <span class="mono">Tatroz <span data-clock>--:--:--</span></span>
-  </div>
-</div>
-<header class="header">
-  <div class="wrap header__inner">
-    <div class="brand">
-      <a class="brand__link" href="index.html" aria-label="Centralia, accueil"><span class="brand__name">Centralia</span><span class="brand__sub">Épicerie de Tatroz · 7j/7</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu </button>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
+    <nav class="nav__links" id="nav-links" aria-label="Navigation principale"><a href="index.html#concept">Le concept</a><a href="index.html#produits">Produits</a><a href="index.html#village">Infos pratiques</a><a href="services.html">Services</a><a href="communes.html">Communes</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a></nav>
+    <div class="nav__right">
+      <span class="pill pill--ambre" data-pill><span class="pill__dot"></span>Ouverture 2027 · 06h–23h</span>
+      <a class="btn btn--primary" href="index.html#concept">Comment entrer ?</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-    <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Épicerie</a><a href="index.html#etal">L'étal</a><a href="index.html#fermes">Fermes</a><a href="index.html#acces">Accès</a><a href="services.html">Services</a><a href="communes.html">Communes</a><a href="a-propos.html">À propos</a><a class="nav__cta" href="contact.html">Contact</a></nav>
   </div>
 </header>
 <main id="contenu">
-<div class="wrap">
-<section class="row">
-  <div class="cell c-8 t-12 tall stack">
-    <div class="sec-num"><b>§404</b> — Erreur</div>
-    <h1 class="h-xl">Ce chemin ne mène nulle part.</h1>
-    <p class="lede">La page que vous cherchez n'existe pas ou a été déplacée.</p>
-  </div>
-  <div class="cell c-4 t-12 tall"><div class="btn-row" style="margin:0"><a class="btn btn--solid" href="index.html">Retour à l'épicerie</a></div></div>
-</section>
-</div>
+<section class="page-hero"><div class="container page-hero__grid">
+  <div><span class="kicker">Erreur 404</span><h1 style="margin-top:16px">Ce sentier ne mène nulle part.</h1><p class="lead">La page que vous cherchez n'existe pas ou a été déplacée.</p></div>
+  <div><a class="btn btn--primary" href="index.html">Retour à l'épicerie</a></div>
+</div></section>
 </main>
 <footer class="footer">
-  <div class="wrap">
-    <div class="row">
-      <div class="cell c-4 t-12">
-        <span class="label">Centralia Sàrl (en constitution)</span>
-        <p>Des épiceries autonomes ouvertes 7j/7 au cœur des villages suisses, et autour d'elles les services dont les habitants ont besoin.</p>
-      </div>
-      <div class="cell c-2 t-6"><span class="label">Épicerie</span><ul>
-        <li><a href="index.html#etal">L'étal</a></li><li><a href="index.html#fermes">Les fermes</a></li><li><a href="index.html#acces">Accès &amp; horaires</a></li></ul></div>
-      <div class="cell c-2 t-6"><span class="label">Centralia</span><ul>
-        <li><a href="services.html">Services</a></li><li><a href="communes.html">Communes</a></li><li><a href="producteurs.html">Producteurs</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
-      <div class="cell c-4 t-12"><span class="label">Contact</span><ul>
-        <li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li><li><a href="contact.html">Formulaire</a></li><li><span data-place>Tatroz · 1617 Attalens · FR</span></li></ul></div>
+  <div class="container">
+    <div class="footer__grid">
+      <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1E3A2F"/><path d="M7 23l6.5-11 4 6.5 2.5-4L25 23z" fill="none" stroke="#F7F5F0" stroke-width="1.8" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="2.6" fill="#2E8B57"/></svg>Centralia</a>
+        <p>L'épicerie autonome du village, ouverte 7j/7, et autour d'elle les services dont les habitants ont besoin. Premier point de vente à Tatroz, dans le réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a>.</p></div>
+      <div><h4>L'épicerie</h4><ul><li><a href="index.html#concept">Le concept 7j/7</a></li><li><a href="index.html#produits">Produits</a></li><li><a href="index.html#village">Infos pratiques</a></li></ul></div>
+      <div><h4>Centralia</h4><ul><li><a href="services.html">Services</a></li><li><a href="communes.html">Communes</a></li><li><a href="producteurs.html">Producteurs</a></li><li><a href="a-propos.html">À propos</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:contact@centralia.ch">contact@centralia.ch</a></li><li><a href="contact.html">Formulaire</a></li><li>Tatroz · 1617 Attalens (FR)</li></ul></div>
     </div>
-    <div class="row"><div class="cell c-12 no-pad"><div class="footer__giant" aria-hidden="true">Tatroz<span>.</span>7/7</div></div></div>
-    <div class="footer__legal">
-      <span>© 2026 Centralia</span>
-      <span><span data-coords>46.52°N · 6.86°E</span> · <span data-alt>Alt. ≈ 780 m</span></span>
-      <span>Partenaire réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener">La Petite Épicerie</a></span>
-      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span>
-    </div>
+    <div class="footer__bottom"><span>© 2026 Centralia Sàrl (en constitution)</span><span><span data-coords>46.52° N · 6.86° E</span> · alt. <span data-alt>≈ 780 m</span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a></span></div>
   </div>
 </footer>
 </body>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE6E0"/><stop offset="1" stop-color="#F3EFE6"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#sky)"/>
+<circle cx="930" cy="170" r="70" fill="#F2D9A8"/>
+<path d="M0 470 L120 360 L210 410 L330 250 L430 350 L520 300 L640 180 L760 330 L850 280 L960 360 L1060 270 L1200 380 V900 H0Z" fill="#B9C6C0"/>
+<path d="M330 250 L380 300 L360 305 L345 290 L320 312 L300 290Z M640 180 L700 255 L672 258 L655 240 L630 262 L610 228Z M1060 270 L1100 315 L1080 318 L1062 300 L1040 312Z" fill="#F7F5F0"/>
+<path d="M0 540 C160 470 300 500 420 470 C560 435 680 480 820 450 C960 420 1080 470 1200 440 V900 H0Z" fill="#8FA89A"/>
+<path d="M0 620 C200 570 420 600 640 580 C860 560 1020 600 1200 575 V900 H0Z" fill="#6E8F74"/>
+<path d="M0 700 C260 660 520 690 760 670 C960 655 1100 680 1200 670 V900 H0Z" fill="#557A5E"/>
+<path d="M120 563 L147 661 L93 661Z" fill="#1E3A2F" opacity="0.77"/>
+<path d="M1105 494 L1127 575 L1083 575Z" fill="#1E3A2F" opacity="0.88"/>
+<path d="M141 547 L163 627 L119 627Z" fill="#1E3A2F" opacity="0.98"/>
+<path d="M1033 532 L1054 609 L1012 609Z" fill="#1E3A2F" opacity="0.82"/>
+<path d="M944 560 L971 659 L917 659Z" fill="#1E3A2F" opacity="0.79"/>
+<path d="M242 579 L275 700 L209 700Z" fill="#1E3A2F" opacity="0.75"/>
+<path d="M1193 611 L1215 690 L1171 690Z" fill="#1E3A2F" opacity="0.86"/>
+<path d="M1120 520 L1142 601 L1098 601Z" fill="#1E3A2F" opacity="0.81"/>
+<path d="M22 571 L51 678 L-7 678Z" fill="#1E3A2F" opacity="0.82"/>
+<path d="M1141 465 L1177 597 L1105 597Z" fill="#1E3A2F" opacity="0.80"/>
+<path d="M1003 552 L1024 630 L982 630Z" fill="#1E3A2F" opacity="0.86"/>
+<path d="M301 569 L321 642 L281 642Z" fill="#1E3A2F" opacity="0.77"/>
+<path d="M117 503 L141 591 L93 591Z" fill="#1E3A2F" opacity="0.79"/>
+<path d="M235 539 L266 651 L204 651Z" fill="#1E3A2F" opacity="0.97"/>
+<path d="M146 557 L169 642 L123 642Z" fill="#1E3A2F" opacity="0.99"/>
+<path d="M939 484 L973 609 L905 609Z" fill="#1E3A2F" opacity="0.82"/>
+<path d="M128 540 L156 644 L100 644Z" fill="#1E3A2F" opacity="0.84"/>
+<path d="M986 520 L1022 652 L950 652Z" fill="#1E3A2F" opacity="0.89"/>
+<path d="M1006 540 L1026 613 L986 613Z" fill="#1E3A2F" opacity="0.77"/>
+<path d="M86 601 L113 699 L59 699Z" fill="#1E3A2F" opacity="0.81"/>
+<path d="M962 555 L992 664 L932 664Z" fill="#1E3A2F" opacity="0.80"/>
+<path d="M1023 567 L1050 665 L996 665Z" fill="#1E3A2F" opacity="0.80"/>
+<path d="M1027 516 L1054 615 L1000 615Z" fill="#1E3A2F" opacity="0.76"/>
+<path d="M130 614 L152 694 L108 694Z" fill="#1E3A2F" opacity="0.81"/>
+<path d="M972 448 L1006 573 L938 573Z" fill="#1E3A2F" opacity="0.83"/>
+<path d="M1191 471 L1218 570 L1164 570Z" fill="#1E3A2F" opacity="0.77"/>
+<rect x="450" y="700" width="360" height="18" fill="#C9C2B4"/>
+<path d="M470 700 V500 L630 410 L790 500 V700Z" fill="#C79A6B"/>
+<path d="M490 700 V489" stroke="#A97D52" stroke-width="2"/>
+<path d="M510 700 V478" stroke="#A97D52" stroke-width="2"/>
+<path d="M530 700 V466" stroke="#A97D52" stroke-width="2"/>
+<path d="M550 700 V455" stroke="#A97D52" stroke-width="2"/>
+<path d="M570 700 V444" stroke="#A97D52" stroke-width="2"/>
+<path d="M590 700 V432" stroke="#A97D52" stroke-width="2"/>
+<path d="M610 700 V421" stroke="#A97D52" stroke-width="2"/>
+<path d="M630 700 V410" stroke="#A97D52" stroke-width="2"/>
+<path d="M650 700 V421" stroke="#A97D52" stroke-width="2"/>
+<path d="M670 700 V432" stroke="#A97D52" stroke-width="2"/>
+<path d="M690 700 V444" stroke="#A97D52" stroke-width="2"/>
+<path d="M710 700 V455" stroke="#A97D52" stroke-width="2"/>
+<path d="M730 700 V466" stroke="#A97D52" stroke-width="2"/>
+<path d="M750 700 V478" stroke="#A97D52" stroke-width="2"/>
+<path d="M770 700 V489" stroke="#A97D52" stroke-width="2"/>
+<path d="M456 504 L630 400 L804 504" fill="none" stroke="#1E3A2F" stroke-width="12" stroke-linejoin="round"/>
+<rect x="530" y="550" width="200" height="150" fill="#2A3D35"/>
+<rect x="536" y="556" width="92" height="138" fill="#F4E6C4" opacity=".9"/>
+<rect x="634" y="556" width="90" height="138" fill="#F4E6C4" opacity=".75"/>
+<rect x="542" y="580" width="80" height="5" fill="#6B4C35"/>
+<rect x="546" y="568" width="10" height="12" fill="#557A5E"/>
+<rect x="561" y="568" width="10" height="12" fill="#E6ECE5"/>
+<rect x="576" y="568" width="10" height="12" fill="#557A5E"/>
+<rect x="591" y="568" width="10" height="12" fill="#C9A35F"/>
+<rect x="606" y="568" width="10" height="12" fill="#C9A35F"/>
+<rect x="542" y="610" width="80" height="5" fill="#6B4C35"/>
+<rect x="546" y="598" width="10" height="12" fill="#8B3A2E"/>
+<rect x="561" y="598" width="10" height="12" fill="#C9A35F"/>
+<rect x="576" y="598" width="10" height="12" fill="#8B3A2E"/>
+<rect x="591" y="598" width="10" height="12" fill="#E6ECE5"/>
+<rect x="606" y="598" width="10" height="12" fill="#557A5E"/>
+<rect x="542" y="640" width="80" height="5" fill="#6B4C35"/>
+<rect x="546" y="628" width="10" height="12" fill="#C9A35F"/>
+<rect x="561" y="628" width="10" height="12" fill="#C9A35F"/>
+<rect x="576" y="628" width="10" height="12" fill="#8B3A2E"/>
+<rect x="591" y="628" width="10" height="12" fill="#8B3A2E"/>
+<rect x="606" y="628" width="10" height="12" fill="#D97724"/>
+<rect x="542" y="670" width="80" height="5" fill="#6B4C35"/>
+<rect x="546" y="658" width="10" height="12" fill="#C9A35F"/>
+<rect x="561" y="658" width="10" height="12" fill="#557A5E"/>
+<rect x="576" y="658" width="10" height="12" fill="#D97724"/>
+<rect x="591" y="658" width="10" height="12" fill="#8B3A2E"/>
+<rect x="606" y="658" width="10" height="12" fill="#E6ECE5"/>
+<rect x="656" y="588" width="46" height="112" fill="#2A3D35" opacity=".25"/>
+<rect x="710" y="610" width="10" height="16" rx="2" fill="#2E8B57"/>
+<rect x="566" y="512" width="128" height="30" rx="4" fill="#F7F5F0"/>
+<text x="630" y="532" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" fill="#1E3A2F">ÉPICERIE · 7/7</text>
+<rect x="840" y="610" width="6" height="110" fill="#8A6A4E"/>
+<path d="M846 616 H950 L966 632 L950 648 H846Z" fill="#F2C230"/><path d="M846 652 H936 L952 668 L936 684 H846Z" fill="#F2C230"/>
+<text x="856" y="637" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#1E1E1E">Épicerie 2 min</text>
+<text x="856" y="673" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" fill="#1E1E1E">Village 5 min</text>
+<path d="M0 790 C300 760 600 780 900 765 C1020 760 1120 770 1200 765 V900 H0Z" fill="#3F6249"/>
+</svg>

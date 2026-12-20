@@ -19,6 +19,26 @@ window.CENTRALIA = {
   altitude: "≈ 780 m",
   fridge: "2–5 °C",
 
+  /* Petits widgets « application » (accueil). Valeurs d'aperçu jusqu'à l'ouverture. */
+  widgets: {
+    bread: "Livré à 06:30",
+    lockers: "En préparation",
+    payment: "TWINT · Carte"
+  },
+
+  /* Image par catégorie de produit (remplace par tes photos : images/produits/xxx.jpg).
+     Un produit peut aussi avoir son propre champ  photo: "images/produits/pain.jpg"  */
+  categoryImages: {
+    "Boulangerie": "images/produit-boulangerie.svg",
+    "Laitier":     "images/produit-laitier.svg",
+    "Légumes":     "images/produit-legumes.svg",
+    "Viande":      "images/produit-viande.svg",
+    "Épicerie":    "images/produit-epicerie.svg",
+    "Boissons":    "images/produit-boissons.svg"
+  },
+  /* Nombre de produits affichés avant « Voir toute la sélection » */
+  productsShown: 6,
+
   /* Les fermes de la page d'accueil (fiches d'exemple à remplacer) */
   farms: [
     { name: "Ferme laitière de la vallée", place: "Veveyse (FR)", km: 1.8,
@@ -38,8 +58,8 @@ window.CENTRALIA = {
     { name: "Pain au levain 600 g",      farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "ok"  },
     { name: "Tresse au beurre",          farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "low" },
     { name: "Croissants (sa–di)",        farm: "Boulangerie au levain",       cat: "Boulangerie", km: 3.2,  stock: "out" },
-    { name: "Lait cru 1 L",              farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok"  },
-    { name: "Yogourt nature",            farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok"  },
+    { name: "Lait cru 1 L",              farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok", photo: "images/produit-lait.svg" },
+    { name: "Yogourt nature",            farm: "Ferme laitière de la vallée", cat: "Laitier",     km: 1.8,  stock: "ok", photo: "images/produit-lait.svg" },
     { name: "Gruyère d'alpage 250 g",    farm: "Fromagerie d'alpage",         cat: "Laitier",     km: 11.5, stock: "ok"  },
     { name: "Beurre de chalet",          farm: "Fromagerie d'alpage",         cat: "Laitier",     km: 11.5, stock: "low" },
     { name: "Carottes en botte",         farm: "Ferme maraîchère",            cat: "Légumes",     km: 4.6,  stock: "ok"  },
