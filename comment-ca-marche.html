@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment ça marche ? · Centralia</title>
+<meta name="description" content="Faire ses courses dans une épicerie autonome Centralia : entrer, se servir, payer. Même sans smartphone.">
+<meta property="og:title" content="Comment ça marche ? · Centralia">
+<meta property="og:description" content="Faire ses courses dans une épicerie autonome Centralia : entrer, se servir, payer. Même sans smartphone.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B4332">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+<div class="utility"><div class="container utility__inner">
+  <div class="utility__store">
+    <span>Magasin sélectionné :</span><b data-store-village>Tatroz</b><span class="utility__sep">—</span><span class="utility__state" data-store-line>Ouverture prévue en 2027</span>
+    <button class="utility__change" id="store-change" type="button" aria-expanded="false" aria-controls="store-panel">Changer</button>
+    <div class="utility__panel" id="store-panel" hidden></div>
+  </div>
+  <nav class="utility__links" aria-label="Aide"><a href="aide.html">Aide &amp; accès seniors</a><a data-phone-link href="aide.html#contact">Assistance :<span class="mono" data-phone data-phone-empty="bientôt">bientôt</span></a></nav>
+</div></div>
+<div class="brandbar"><div class="container brandbar__inner">
+  <a class="logo" href="index.html" aria-label="Centralia, accueil"><span class="logo__mark" aria-hidden="true"></span><span class="logo__name">Centralia<small>Épiceries de village · 7j/7</small></span></a>
+  <nav class="menu" id="menu" aria-label="Menu principal"><a href="magasins.html">Nos magasins</a><a href="produits.html">Nos produits</a><a href="comment-ca-marche.html" aria-current="page">Comment ça marche ?</a><a href="producteurs.html">Producteurs suisses</a><a class="menu__cta" href="magasins.html">Trouver un magasin</a><a class="menu__cta menu__cta--alt" href="communes.html">Ouvrir un point de vente</a></nav>
+  <div class="brandbar__cta"><a class="btn btn--primary btn--square" href="magasins.html">Trouver un magasin</a></div>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+</div></div>
+</header>
+<main id="contenu">
+<section class="page-hero"><div class="container page-hero__grid">
+  <div><div class="crumbs"><a href="index.html">Accueil</a> › Comment ça marche ?</div><h1>Faire ses courses, en trois étapes.</h1><p class="lead">Pas de caisse ni de file d'attente. Tout est pensé pour être simple dès la première visite, pour toute la famille comme pour nos aînés.</p></div><div><div class="btn-row"><a class="btn btn--primary btn--square" href="aide.html">Guide pas à pas</a></div></div>
+</div></section><section class="section section--lin" id="comment"><div class="container">
+  <div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Les trois étapes</span><h2>Entrer, se servir, payer.</h2></div></div>
+  <div class="how">
+    <div class="how__step"><span class="how__num">1</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><path d="M7 12h10"/></svg></span><h3>J'entre</h3><p>Je présente ma carte bancaire, mon badge ou mon téléphone devant le lecteur à côté de la porte. La porte s'ouvre.</p></div>
+    <div class="how__step"><span class="how__num">2</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6M16 10l-3-6"/><path d="M9 14v3M15 14v3"/></svg></span><h3>Je fais mes courses</h3><p>Je prends mon temps. Les produits sont rangés clairement et les prix sont bien affichés.</p></div>
+    <div class="how__step"><span class="how__num">3</span><span class="how__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></span><h3>Je paie à la borne</h3><p>Je passe mes articles à la borne et je paie par carte ou TWINT. Un ticket m'est remis si je le souhaite.</p></div>
+  </div>
+  <div class="nophone">
+    <div class="nophone__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M3 3l18 18"/></svg></div>
+    <div><h3>Pas de smartphone ? Aucun souci.</h3>
+      <p>Vous pouvez faire vos courses sans téléphone, avec ce que vous avez déjà dans votre porte-monnaie :</p>
+      <ul><li>votre <strong>carte bancaire habituelle</strong>, pour entrer et pour payer ;</li><li>ou un <strong>badge personnel</strong>, remis à l'inscription (prévu).</li></ul></div>
+    <a class="btn btn--primary" href="aide.html#sans-smartphone">En savoir plus</a>
+  </div>
+</div></section>
+<section class="section "><div class="container"><div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>En toute confiance</span><h2>Simple, sûr et accompagné.</h2></div></div><div class="cards "><div class="card "><div class="card__top"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4a1 1 0 011-1h12a1 1 0 011 1v17M3 21h18"/><circle cx="15" cy="12" r="1"/></svg></div></div><h3>Un accès personnel</h3><p>Chaque entrée est liée à une carte, un badge ou un compte : le magasin reste un lieu sûr.</p></div><div class="card "><div class="card__top"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></svg></div></div><h3>Des paiements sécurisés</h3><p>Carte bancaire ou TWINT, à la borne ou dans l'application.</p></div><div class="card "><div class="card__top"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.8 0 4.5 2 4.5 5"/></svg></div></div><h3>Des personnes pour vous aider</h3><p>Des gérants de la région, et des permanences d'accueil au lancement.</p></div></div></div></section><section class="section "><div class="container"><div class="franchise"><div><h2>Encore une question ?</h2><p>Notre page d'aide répond aux questions fréquentes, en grands caractères.</p></div><div class="btn-row"><a class="btn btn--ambre" href="aide.html">Aide &amp; accès seniors</a><a class="btn btn--white" href="contact.html">Nous écrire</a></div></div></div></section>
+</main>
+<footer class="footer"><div class="container">
+  <div class="f-top">
+    <div class="f-help">
+      <div class="f-help__txt"><span class="f-label">Ligne d'assistance</span><p>Une question devant la porte ou besoin d'un badge physique ? Notre équipe, basée en Suisse, vous répond par téléphone, 7j/7 de 06h à 23h.</p></div>
+      <div class="f-help__num"><span class="big" data-phone data-phone-empty="Numéro communiqué à l'ouverture">Numéro communiqué à l'ouverture</span><span class="f-help__hours">7j/7 · 06:00 – 23:00 · ou <a href="mailto:contact@centralia.ch">contact@centralia.ch</a></span></div>
+    </div>
+  </div>
+  <div class="f-grid">
+    <div class="f-col"><span class="f-label">01</span><h4>L'enseigne &amp; nos engagements</h4><ul>
+      <li><a href="a-propos.html">Qui sommes-nous ?</a></li><li><a href="index.html#engagements">Nos engagements</a></li><li><a href="producteurs.html">Producteurs suisses</a></li><li><a href="contact.html?sujet=emploi">Travailler avec nous</a></li></ul></div>
+    <div class="f-col"><span class="f-label">02</span><h4>Nos magasins &amp; ouverture d'un point de vente</h4><ul>
+      <li><a href="magasins.html">Le réseau de magasins</a></li><li><a href="magasins.html">Trouver un magasin</a></li><li><a href="communes.html">Communes : accueillir un magasin</a></li><li><a href="services.html">Services du village</a></li></ul></div>
+    <div class="f-col"><span class="f-label">03</span><h4>Informations pratiques &amp; accès seniors</h4><ul>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="aide.html">Aide &amp; accès seniors</a></li><li><a href="aide.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Nous écrire</a></li></ul></div>
+    <div class="f-col f-news"><span class="f-label">Lettre d'information</span><h4>Les offres familles de la semaine</h4>
+      <p>Une fois par semaine : les offres familles et les nouvelles de votre magasin.</p>
+      <form id="newsletter" novalidate><label class="sr" for="nl-mail">Votre adresse e-mail</label><input id="nl-mail" name="mail" type="email" autocomplete="email" placeholder="votre@adresse.ch" required><button type="submit">S'inscrire</button></form>
+      <small>Envoi hebdomadaire dès l'ouverture. Désinscription en un clic.</small></div>
+  </div>
+  <div class="f-sign">
+    <span class="f-sign__made"><span class="logo__mark" aria-hidden="true"></span>Conçu et approvisionné en Suisse</span>
+    <span class="lang" role="group" aria-label="Langue"><a href="index.html" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="de" title="Bientôt disponible">DE</span><span aria-disabled="true" lang="it" title="Bientôt disponible">IT</span></span>
+    <span class="f-legal"><span>© 2026 Centralia Sàrl (en constitution)</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Protection des données</a></span>
+  </div>
+</div></footer>
+</body>
+</html>

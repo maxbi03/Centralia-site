@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos magasins · Centralia</title>
+<meta name="description" content="Trouver une épicerie Centralia près de chez vous : statut d'ouverture, horaires, adresse et services. Premier magasin à Tatroz (FR).">
+<meta property="og:title" content="Nos magasins · Centralia">
+<meta property="og:description" content="Trouver une épicerie Centralia près de chez vous : statut d'ouverture, horaires, adresse et services. Premier magasin à Tatroz (FR).">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B4332">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+<div class="utility"><div class="container utility__inner">
+  <div class="utility__store">
+    <span>Magasin sélectionné :</span><b data-store-village>Tatroz</b><span class="utility__sep">—</span><span class="utility__state" data-store-line>Ouverture prévue en 2027</span>
+    <button class="utility__change" id="store-change" type="button" aria-expanded="false" aria-controls="store-panel">Changer</button>
+    <div class="utility__panel" id="store-panel" hidden></div>
+  </div>
+  <nav class="utility__links" aria-label="Aide"><a href="aide.html">Aide &amp; accès seniors</a><a data-phone-link href="aide.html#contact">Assistance :<span class="mono" data-phone data-phone-empty="bientôt">bientôt</span></a></nav>
+</div></div>
+<div class="brandbar"><div class="container brandbar__inner">
+  <a class="logo" href="index.html" aria-label="Centralia, accueil"><span class="logo__mark" aria-hidden="true"></span><span class="logo__name">Centralia<small>Épiceries de village · 7j/7</small></span></a>
+  <nav class="menu" id="menu" aria-label="Menu principal"><a href="magasins.html" aria-current="page">Nos magasins</a><a href="produits.html">Nos produits</a><a href="comment-ca-marche.html">Comment ça marche ?</a><a href="producteurs.html">Producteurs suisses</a><a class="menu__cta" href="magasins.html">Trouver un magasin</a><a class="menu__cta menu__cta--alt" href="communes.html">Ouvrir un point de vente</a></nav>
+  <div class="brandbar__cta"><a class="btn btn--primary btn--square" href="magasins.html">Trouver un magasin</a></div>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+</div></div>
+</header>
+<main id="contenu">
+<section class="page-hero"><div class="container page-hero__grid">
+  <div><div class="crumbs"><a href="index.html">Accueil</a> › Nos magasins</div><h1>Trouver votre épicerie.</h1><p class="lead">Notre premier magasin ouvre à Tatroz (FR) en 2027. D'autres villages suivront, avec les communes qui le souhaitent.</p></div><div><form class="finder" id="finder" role="search">
+        <label for="q">Trouver mon magasin</label>
+        <div class="finder__row"><input id="q" name="q" inputmode="search" autocomplete="postal-code" placeholder="NPA ou village, ex. 1617 ou Tatroz"><button class="btn btn--primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Rechercher</button></div>
+        <p class="finder__hint">Premier magasin : Tatroz (FR). D'autres villages suivront.</p>
+        <div class="finder__result" id="finder-result" hidden aria-live="polite"></div>
+      </form></div>
+</div></section><section class="section" id="acces"><div class="container">
+  <div class="cards cards--2">
+    <div class="card card--foret">
+      <span class="eyebrow" style="color:#E8D2BC"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Votre magasin</span>
+      <h2 style="color:#fff" data-store-name>Épicerie de Tatroz</h2>
+      <div data-store-status data-dark></div>
+      <ul class="check" style="margin-top:10px">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><span data-store-address>Tatroz, 1617 Attalens</span> · adresse exacte à l'ouverture</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Tous les jours, <span class="mono" data-store-hours>06:00 – 23:00</span></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4a1 1 0 011-1h12a1 1 0 011 1v17M3 21h18"/><circle cx="15" cy="12" r="1"/></svg><span>Entrée avec carte bancaire, badge ou application</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg><span>Réseau <a href="https://lapetiteepicerie.ch" target="_blank" rel="noopener" style="color:#fff">La Petite Épicerie</a></span></li>
+      </ul>
+    </div>
+    <div class="card card--bois">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>Une question avant de venir ?</span>
+      <h2>Nous sommes là pour vous aider.</h2>
+      <p>Première visite, inscription, paiement : notre page d'aide explique tout, étape par étape, en grands caractères.</p>
+      <div class="btn-row" style="margin-top:12px"><a class="btn btn--primary" href="aide.html">Assistance &amp; aide seniors</a><a class="btn btn--outline" href="contact.html">Nous écrire</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section section--lin" id="magasins"><div class="container">
+  <div class="section-head"><div><span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Notre réseau de magasins</span><h2>Une épicerie au cœur de chaque village.</h2><p class=lead>Nous commençons à Tatroz, puis nous ouvrirons d'autres magasins avec les communes qui le souhaitent. Voici les formats que nous proposons.</p></div><a class="btn btn--ambre" href="communes.html">Ouvrir un point de vente</a></div>
+  <div class="stores" id="stores"></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="franchise">
+    <div><h2>Votre commune n'a plus de magasin ?</h2><p>Nous installons et exploitons l'épicerie, la commune nous aide à trouver le local. Un seul interlocuteur, un projet sur mesure.</p></div>
+    <div class="btn-row"><a class="btn btn--ambre" href="communes.html">Accueillir un magasin</a><a class="btn btn--white" href="contact.html?sujet=commune">Prendre contact</a></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="footer"><div class="container">
+  <div class="f-top">
+    <div class="f-help">
+      <div class="f-help__txt"><span class="f-label">Ligne d'assistance</span><p>Une question devant la porte ou besoin d'un badge physique ? Notre équipe, basée en Suisse, vous répond par téléphone, 7j/7 de 06h à 23h.</p></div>
+      <div class="f-help__num"><span class="big" data-phone data-phone-empty="Numéro communiqué à l'ouverture">Numéro communiqué à l'ouverture</span><span class="f-help__hours">7j/7 · 06:00 – 23:00 · ou <a href="mailto:contact@centralia.ch">contact@centralia.ch</a></span></div>
+    </div>
+  </div>
+  <div class="f-grid">
+    <div class="f-col"><span class="f-label">01</span><h4>L'enseigne &amp; nos engagements</h4><ul>
+      <li><a href="a-propos.html">Qui sommes-nous ?</a></li><li><a href="index.html#engagements">Nos engagements</a></li><li><a href="producteurs.html">Producteurs suisses</a></li><li><a href="contact.html?sujet=emploi">Travailler avec nous</a></li></ul></div>
+    <div class="f-col"><span class="f-label">02</span><h4>Nos magasins &amp; ouverture d'un point de vente</h4><ul>
+      <li><a href="magasins.html">Le réseau de magasins</a></li><li><a href="magasins.html">Trouver un magasin</a></li><li><a href="communes.html">Communes : accueillir un magasin</a></li><li><a href="services.html">Services du village</a></li></ul></div>
+    <div class="f-col"><span class="f-label">03</span><h4>Informations pratiques &amp; accès seniors</h4><ul>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="aide.html">Aide &amp; accès seniors</a></li><li><a href="aide.html#faq">Questions fréquentes</a></li><li><a href="contact.html">Nous écrire</a></li></ul></div>
+    <div class="f-col f-news"><span class="f-label">Lettre d'information</span><h4>Les offres familles de la semaine</h4>
+      <p>Une fois par semaine : les offres familles et les nouvelles de votre magasin.</p>
+      <form id="newsletter" novalidate><label class="sr" for="nl-mail">Votre adresse e-mail</label><input id="nl-mail" name="mail" type="email" autocomplete="email" placeholder="votre@adresse.ch" required><button type="submit">S'inscrire</button></form>
+      <small>Envoi hebdomadaire dès l'ouverture. Désinscription en un clic.</small></div>
+  </div>
+  <div class="f-sign">
+    <span class="f-sign__made"><span class="logo__mark" aria-hidden="true"></span>Conçu et approvisionné en Suisse</span>
+    <span class="lang" role="group" aria-label="Langue"><a href="index.html" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="de" title="Bientôt disponible">DE</span><span aria-disabled="true" lang="it" title="Bientôt disponible">IT</span></span>
+    <span class="f-legal"><span>© 2026 Centralia Sàrl (en constitution)</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Protection des données</a></span>
+  </div>
+</div></footer>
+</body>
+</html>

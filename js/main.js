@@ -87,7 +87,7 @@
       if (hit) {
         setStore(hit.id);
         out.innerHTML = '<strong>' + esc(hit.name) + '</strong><br>' + esc(hit.address) + '<br>' + statusHTML(hit) +
-          '<br><a class="btn btn--primary" href="index.html#magasins">Voir ce magasin</a>';
+          '<br><a class="btn btn--primary" href="magasins.html#acces">Voir ce magasin</a>';
       } else {
         out.innerHTML = "<strong>Pas encore de magasin près de « " + esc(form.q.value.trim()) + " ».</strong><br>Notre premier magasin ouvre à Tatroz (FR). Vous aimeriez une épicerie dans votre village ?" +
           '<br><a class="btn btn--ambre" href="contact.html?sujet=lieu">Proposer mon village</a>';

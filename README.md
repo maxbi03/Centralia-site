@@ -11,7 +11,10 @@ Design « Enseigne suisse moderne & nature » :
 
 | Page | Contenu |
 |---|---|
-| `index.html` | Sélecteur de magasin, recherche par NPA, comment ça marche, offres à onglets, réseau, engagements |
+| `index.html` | Accueil : recherche par NPA, accès aux 4 rubriques, engagements |
+| `magasins.html` | Nos magasins : recherche, magasin choisi, réseau |
+| `produits.html` | Nos produits : offres à onglets, rayons |
+| `comment-ca-marche.html` | Comment ça marche ? : 3 étapes, sans smartphone, confiance |
 | `aide.html` | Assistance et aide seniors : pas à pas, sans smartphone, FAQ |
 | `communes.html` | Ouvrir un point de vente |
 | `producteurs.html`, `services.html`, `a-propos.html`, `contact.html`, `mentions-legales.html` | Pages annexes |
